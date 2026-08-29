@@ -21,8 +21,8 @@ for h in heads:
     if h["lvl"] == 1: h1[h["t"]] = logical
     else: h2[f"{h['t'][0]}{len(h2)}"] = [h["t"], logical]
 figs, tabs = {}, {}
-for lbl, store, nums in (("Figure", figs, list(range(1, 6))),
-                          ("Table", tabs, list(range(1, 7)) + [f"B{i}" for i in range(1, 8)])):
+for lbl, store, nums in (("Figure", figs, list(range(1, 5))),
+                          ("Table", tabs, ["1a", "1b"] + list(range(2, 8)) + [f"B{i}" for i in range(1, 10)])):
     for num in nums:
         key = f"{lbl} {num}."
         found = next((p for p in range(start, npages + 1) if key in pages[p - 1]), None)

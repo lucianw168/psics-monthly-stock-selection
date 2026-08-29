@@ -5,6 +5,7 @@ const {
   Paragraph, TextRun, AlignmentType, HeadingLevel, Table, TableRow, TableCell, WidthType, BorderStyle, TableLayoutType,
   ImageRun, Math: DMath, MathRun, MathFraction, MathSubScript, MathSuperScript, MathSubSuperScript,
   MathSum, MathRadical, ShadingType, TabStopType, PageBreak, LevelFormat, convertInchesToTwip,
+  ExternalHyperlink,
 } = docx;
 const A = { font: "Arial" };
 const T = (text, opts = {}) => new TextRun({ text, ...A, size: 22, ...opts });
@@ -23,6 +24,11 @@ function body(text, opts = {}) {
   }
   return P(runs, opts);
 }
+const linkBody = (label, url) => P([new ExternalHyperlink({
+  link: url,
+  children: [new TextRun({ text: `${label}: ${url}`, ...A, size: 22,
+    style: "Hyperlink", color: "0563C1", underline: {} })],
+})]);
 const H1 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 360, after: 180 }, children: [new TextRun({ text, ...A, size: 28, bold: true, color: "000000" })] });
 const H2 = (text) => new Paragraph({ heading: HeadingLevel.HEADING_2, spacing: { before: 280, after: 140 }, children: [new TextRun({ text, ...A, size: 24, bold: true, color: "000000" })] });
 const mr = (t) => new MathRun(t);
@@ -43,7 +49,13 @@ const imgSvg = (svgPath, pngFallbackPath, w, h) => new Paragraph({
 });
 // simple bordered data table, single-spaced Arial 9.5
 function dataTable(headers, rows, colWidthsIn, opts = {}) {
-  const DXA = colWidthsIn.map((w) => Math.round(w * 1440));
+  // Keep every table inside the 6.27-inch text area of A4 with one-inch
+  // margins. A small safety margin prevents renderer rounding from pushing
+  // the right border into the page margin.
+  const maxWidthIn = 6.18;
+  const requested = colWidthsIn.reduce((a, b) => a + b, 0);
+  const scale = requested > maxWidthIn ? maxWidthIn / requested : 1;
+  const DXA = colWidthsIn.map((w) => Math.round(w * scale * 1440));
   const marginY = opts.cellMarginY === undefined ? 40 : opts.cellMarginY;
   const marginX = opts.cellMarginX === undefined ? 80 : opts.cellMarginX;
   const cell = (txt, bold = false, i = 0) => new TableCell({
@@ -54,6 +66,8 @@ function dataTable(headers, rows, colWidthsIn, opts = {}) {
   });
   return new Table({
     columnWidths: DXA, width: { size: DXA.reduce((a, b) => a + b, 0), type: WidthType.DXA },
+    layout: TableLayoutType.FIXED,
+    alignment: AlignmentType.CENTER,
     rows: [new TableRow({ tableHeader: true, cantSplit: true, children: headers.map((h, i) => cell(h, true, i)) }),
       ...rows.map((r) => new TableRow({ cantSplit: true, children: r.map((c, i) => cell(c, false, i)) }))],
   });
@@ -90,4 +104,4 @@ const eqPara = (mathChildren, label) => {
     })],
   });
 };
-module.exports = { docx, T, P, body, H1, H2, mr, caption, img, imgSvg, dataTable, eqPara, A };
+module.exports = { docx, T, P, body, linkBody, H1, H2, mr, caption, img, imgSvg, dataTable, eqPara, A };

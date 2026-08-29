@@ -114,7 +114,7 @@ function results() {
       nrows.push([poolName[pool], stat, f(real, 4), f(v.mean, 4), f(v.q05, 4), f(v.median, 4), f(v.q95, 4), f(v.max, 4), f(p, 3)]);
     }
   }
-  out.push(dataTable(["Universe", "Statistic", "Real", "Mean", "q05", "Median", "q95", "Maximum", "p"], nrows,
+  out.push(dataTable(["Universe", "Statistic", "Real", "Mean", "q05", "Median", "q95", "Max.", "p"], nrows,
     [0.72, 1.35, 0.6, 0.6, 0.55, 0.6, 0.55, 0.62, 0.45], {cellMarginX: 20, cellMarginY: 20}));
   out.push(caption("Table 6. Full-retrain label-permutation distributions (199 replicates), recomputed using elapsed-calendar CAGR and daily maximum drawdown. Terminal wealth is a correlated secondary statistic."));
   out.push(imgSvg(`${FIG7}/fig_psics_calendar_label_nulls.svg`, `${FIG7}/fig_psics_calendar_label_nulls.png`, 6.15, 2.25));
@@ -141,7 +141,7 @@ function results() {
   }
   out.push(dataTable(["Universe", "Sensitivity", "Terminal", "CAGR", "MDD", "Calmar"], pitRows,
     [0.8, 2.5, 0.72, 0.72, 0.72, 0.72], {cellMarginX: 22, cellMarginY: 20}));
-  out.push(caption("Table 7. Information-time and current-vintage sensitivities. All paper-facing ratios use one elapsed-calendar convention. The forward-factor and effective-industry rows have their own matched corrected-current comparators; their level differences from headline PSICS are not single-factor attribution estimates. The joint arm simultaneously uses T−1 explanatory inputs, the preceding snapshot on all fourteen collision decisions, current-vintage SW2021 effective intervals, a forward-recursive corporate-action factor and the corresponding causal execution ledger."));
+  out.push(caption("Table 7. Information-time and current-vintage sensitivities. All paper-facing ratios use one elapsed-calendar convention. The forward-factor and effective-industry rows have their own matched corrected-current comparators; their level differences from headline PSICS are not single-factor attribution estimates. The joint arm simultaneously uses T−1 explanatory inputs, the preceding snapshot on all fourteen collision decisions, current-vintage SW2021 effective intervals, a forward-recursive corporate-action factor and the corresponding forward-only execution ledger."));
   out.push(body(`The lag experiment is economically material rather than cosmetic. In the CSI 1000, moving every explanatory input from T0 to T−1 reduces terminal wealth from ${f(p21arm("1000", "corrected_T0").terminal, 2)} to ${f(p21arm("1000", "lag1").terminal, 2)} and expands drawdown from ${pct(100 * p21arm("1000", "corrected_T0").mdd, 1)} to ${pct(100 * p21arm("1000", "lag1").mdd, 1)}; T−2 terminates at ${f(p21arm("1000", "lag2").terminal, 2)}. The CSI 500 levels remain near ${f(p21arm("905", "corrected_T0").terminal, 2)} across the two lags and its drawdown becomes shallower. These are full feature rebuilds and walk-forward refits, not shifted return series. They mitigate same-evening publication risk but cannot recover later vendor revisions.`));
   out.push(body(`Replacing the current-vintage hfq-dependent feature path with a forward-recursive factor does not eliminate the result: the matched rebuilt arms terminate at ${f(p21arm("1000", "causal_factor_feature").terminal, 2)}/${f(p21arm("905", "causal_factor_feature").terminal, 2)} in the CSI 1000/CSI 500. This is not a historical factor-vintage proof because the vendor pre-close field was obtained from a current query. The current-vintage SW2021 effective-date reconstruction likewise preserves positive levels, but it is an effective-interval sensitivity rather than an announcement-time archive; the inclusive out-date convention is frozen because the provider defines a removal date but not the interval boundary. The joint conservative arm terminates at ${f(p21arm("1000", "joint_conservative").terminal, 2)}/${f(p21arm("905", "joint_conservative").terminal, 2)}, still above the official close total-return terminals ${f(official("1000").terminal, 2)}/${f(official("905").terminal, 2)}, while the CSI 1000 drawdown widens to ${pct(100 * p21arm("1000", "joint_conservative").mdd, 1)}. It is the strongest available stress test, not certification of strict point-in-time data.`));
   for (const pool of ["1000", "905"]) {
@@ -213,7 +213,7 @@ function appendixB() {
     blockRows.push([poolName[pool], label, f(v["6"].mean_pct_mo, 3), `[${f(v["3"].ci95_pct_mo[0],2)}, ${f(v["3"].ci95_pct_mo[1],2)}]`, `[${f(v["6"].ci95_pct_mo[0],2)}, ${f(v["6"].ci95_pct_mo[1],2)}]`, `[${f(v["12"].ci95_pct_mo[0],2)}, ${f(v["12"].ci95_pct_mo[1],2)}]`]);
   }
   out.push(dataTable(["Universe", "Monthly difference", "Mean", "Block 3 CI", "Block 6 CI", "Block 12 CI"], blockRows,
-    [0.85, 1.55, 0.55, 1.1, 1.1, 1.1], {cellMarginX: 20, cellMarginY: 20}));
+    [0.85, 1.55, 0.55, 1.1, 1.1, 1.1], {cellMarginX: 20, cellMarginY: 10}));
   out.push(caption("Table B4. Conditional 95% circular block-bootstrap intervals (10,000 draws; percentage points per month)."));
   const sectorRows = [];
   for (const pool of ["1000", "905"]) {
@@ -222,7 +222,8 @@ function appendixB() {
     sectorRows.push([poolName[pool], "Unclassified eligible", f(S[pool].UNKNOWN_ELIGIBLE.terminal), pct(S[pool].UNKNOWN_ELIGIBLE.mdd_pct, 1), f(S[pool].UNKNOWN_ELIGIBLE.calmar)]);
     sectorRows.push([poolName[pool], "No sector gate", f(S[pool].NO_SECTOR_GATE.terminal), pct(S[pool].NO_SECTOR_GATE.mdd_pct, 1), f(S[pool].NO_SECTOR_GATE.calmar)]);
   }
-  out.push(dataTable(["Universe", "Sector treatment", "Terminal", "MDD", "Calmar"], sectorRows, [1.05, 2.2, 0.9, 0.9, 0.9]));
+  out.push(dataTable(["Universe", "Sector treatment", "Terminal", "MDD", "Calmar"], sectorRows,
+    [1.05, 2.2, 0.9, 0.9, 0.9], {cellMarginX: 20, cellMarginY: 10}));
   out.push(caption("Table B5. Fixed sector-coverage sensitivities. Extra-candidate scores were recomputed with the selected histogram gradient-boosting specification; the selected PSICS row is retained as the reference."));
 
   out.push(H2("B.5 Unclassified-sector diagnostics"));
@@ -237,10 +238,10 @@ function appendixB() {
     }
   }
   out.push(dataTable(["Universe", "Group", "n", "Share", "Median index wt", "Median amount CNYm", "Median turnover", "Label coverage"], unknownCoverage,
-    [0.7, 0.8, 0.55, 0.58, 0.75, 0.95, 0.9, 0.85], {cellMarginX: 20, cellMarginY: 20}));
+    [0.7, 0.8, 0.55, 0.58, 0.75, 0.95, 0.9, 0.85], {cellMarginX: 20, cellMarginY: 10}));
   out.push(caption("Table B6. Unclassified-sector coverage and observable characteristics at evaluation decisions. Amount is the 20-day average trading amount; group comparisons are descriptive."));
   out.push(dataTable(["Universe", "Group", "Mean 20-day return", "Median 20-day return", "Mean E5 path return", "Median E5 path return"], unknownOutcomes,
-    [0.8, 0.9, 1.05, 1.05, 1.05, 1.05], {cellMarginX: 20, cellMarginY: 20}));
+    [0.8, 0.9, 1.05, 1.05, 1.05, 1.05], {cellMarginX: 20, cellMarginY: 10}));
   out.push(caption("Table B7. Unclassified-sector outcome diagnostics among rows with resolved labels. Lower label coverage prevents interpreting these observed-row comparisons as missing-at-random evidence."));
 
   out.push(H2("B.6 Point-in-time and information-lag sensitivities"));

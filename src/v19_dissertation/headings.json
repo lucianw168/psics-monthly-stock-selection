@@ -104,6 +104,10 @@
   "t": "5.5 Exploratory joint-embedding augmentation"
  },
  {
+  "lvl": 2,
+  "t": "5.6 Information-time and data-vintage sensitivity"
+ },
+ {
   "lvl": 1,
   "t": "6. Discussion"
  },
@@ -136,6 +140,10 @@
   "t": "A.4 Environment"
  },
  {
+  "lvl": 2,
+  "t": "A.5 Public code and aggregate-evidence release"
+ },
+ {
   "lvl": 1,
   "t": "Appendix B. Supporting experiments"
  },
@@ -161,10 +169,18 @@
  },
  {
   "lvl": 2,
-  "t": "B.6 Hindsight representation diagnostic"
+  "t": "B.6 Point-in-time and information-lag sensitivities"
  },
  {
   "lvl": 2,
-  "t": "B.7 Reporting conventions"
+  "t": "B.7 Benchmark and constituent-timing sensitivities"
+ },
+ {
+  "lvl": 2,
+  "t": "B.8 Hindsight representation diagnostic"
+ },
+ {
+  "lvl": 2,
+  "t": "B.9 Reporting conventions"
  }
 ]

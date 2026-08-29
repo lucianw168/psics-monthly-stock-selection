@@ -1,5 +1,5 @@
 // Assemble the dissertation. Usage: node main.js <resultMode: revision|a3>
-const { docx, T, P, body, H1, H2, caption, img, imgSvg } = require("./helpers.js");
+const { docx, T, P, body, linkBody, H1, H2, caption, img, imgSvg } = require("./helpers.js");
 const { coverPages, COVER_SPLIT } = require("./cover.js");
 const A = require("./contentA.js"), B = require("./contentB.js"), C = require("./contentC_revision.js");
 const fs = require("fs");
@@ -71,6 +71,13 @@ const children = [
   body("Main reported family: PSICS; next-open-aligned and close-aligned total-return indices; a twenty-name low-volatility interface; component-matched zero-innovation and momentum satellite controls; unclassified-sector and no-sector-gate sensitivities; and 199 full-retrain label permutations in each universe. Exploratory representation family: trained and random latent augmentations, task-aware and time-shift controls, information-breakpoint probes and paired label-permutation analyses. Appendix B reports these exploratory gates without treating them as a family-wise-confirmatory set."),
   H2("A.4 Environment"),
   body("The archived analysis environment used Python 3.14.3; NumPy 2.4.3; pandas 3.0.1; pyarrow 23.0.1; scikit-learn 1.8.0; SciPy 1.17.1; PyTorch 2.11.0 (Apple MPS); LightGBM 4.6.0; CatBoost 1.2.10; Tushare 1.4.29; AKShare 1.18.64; Baostock 00.9.30; Node.js 22.22.1; and the docx JavaScript package 9.7.1. The public requirements lock and release manifest record the remaining document and plotting dependencies. Reported table values were generated from stored aggregate artifacts rather than re-entered manually."),
+  H2("A.5 Public code and aggregate-evidence release"),
+  body("A public code-and-aggregate-evidence package accompanies this dissertation. It excludes raw and row-level licensed data, security lists, portfolio holdings and trade records, model files, credentials, institutional assets and the dissertation itself. The repository records public-normalised source hashes separately from the archived-run hashes because private roots and source-layout references were replaced during publication. Verification of the public package establishes file integrity and source syntax; it does not reconstruct licensed inputs or independently prove the empirical claims."),
+  linkBody("Repository", "https://github.com/lucianw168/psics-monthly-stock-selection"),
+  linkBody("Fixed analysis snapshot", "https://github.com/lucianw168/psics-monthly-stock-selection/tree/23d11e320034c9bc657f55cc469ffd67a4be98a0"),
+  linkBody("Data-access statement", "https://github.com/lucianw168/psics-monthly-stock-selection/blob/23d11e320034c9bc657f55cc469ffd67a4be98a0/DATA_ACCESS.md"),
+  linkBody("Integrity manifest", "https://github.com/lucianw168/psics-monthly-stock-selection/blob/23d11e320034c9bc657f55cc469ffd67a4be98a0/SHA256SUMS"),
+  linkBody("Versioned release", "https://github.com/lucianw168/psics-monthly-stock-selection/releases/tag/v1.0.0-dissertation"),
   ...C.appendixB(),
 ];
 const cp = coverPages(title);
