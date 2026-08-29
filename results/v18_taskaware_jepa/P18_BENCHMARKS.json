@@ -1,0 +1,110 @@
+{
+ "1000": {
+  "INDEX_price": {
+   "terminal": 1.2046,
+   "cagr": 0.0402,
+   "mdd": -0.4671,
+   "calmar": 0.0861,
+   "sharpe_m": 0.276
+  },
+  "INDEX_note": "official index price series (local); total-return series unavailable locally - dividend yield omitted, disclosed",
+  "EXPOSURE_MATCHED_TWIN": {
+   "terminal": 1.4579,
+   "cagr": 0.0831,
+   "mdd": -0.3425,
+   "calmar": 0.2426,
+   "sharpe_m": 0.481
+  },
+  "avg_equity_share_A3": 0.805,
+  "TRANSPARENT_LV20": {
+   "terminal": 3.2698,
+   "cagr": 0.2852,
+   "mdd": -0.1775,
+   "calmar": 1.6063,
+   "sharpe_m": 1.476
+  },
+  "A3": {
+   "terminal": 3.4555,
+   "cagr": 0.3003,
+   "mdd": -0.167,
+   "calmar": 1.7981,
+   "sharpe_m": 1.546
+  },
+  "D1T0_FUSION": {
+   "terminal": 3.9032,
+   "cagr": 0.3343,
+   "mdd": -0.1561,
+   "calmar": 2.1409,
+   "sharpe_m": 1.779
+  },
+  "A3_vs_index": {
+   "excess_ann_pct": 20.35,
+   "tracking_error_ann_pct": 17.55,
+   "information_ratio": 1.16
+  },
+  "D1T0_vs_index": {
+   "excess_ann_pct": 22.73,
+   "tracking_error_ann_pct": 16.71,
+   "information_ratio": 1.36
+  },
+  "TRANSPARENT_vs_index": {
+   "excess_ann_pct": 19.21,
+   "tracking_error_ann_pct": 17.31,
+   "information_ratio": 1.11
+  }
+ },
+ "905": {
+  "INDEX_price": {
+   "terminal": 1.1709,
+   "cagr": 0.034,
+   "mdd": -0.4181,
+   "calmar": 0.0813,
+   "sharpe_m": 0.253
+  },
+  "INDEX_note": "official index price series (local); total-return series unavailable locally - dividend yield omitted, disclosed",
+  "EXPOSURE_MATCHED_TWIN": {
+   "terminal": 1.332,
+   "cagr": 0.0626,
+   "mdd": -0.3563,
+   "calmar": 0.1757,
+   "sharpe_m": 0.397
+  },
+  "avg_equity_share_A3": 0.839,
+  "TRANSPARENT_LV20": {
+   "terminal": 1.9827,
+   "cagr": 0.156,
+   "mdd": -0.241,
+   "calmar": 0.6473,
+   "sharpe_m": 0.883
+  },
+  "A3": {
+   "terminal": 1.7202,
+   "cagr": 0.1217,
+   "mdd": -0.2825,
+   "calmar": 0.4309,
+   "sharpe_m": 0.713
+  },
+  "D1T0_FUSION": {
+   "terminal": 1.9099,
+   "cagr": 0.1469,
+   "mdd": -0.253,
+   "calmar": 0.5805,
+   "sharpe_m": 0.828
+  },
+  "A3_vs_index": {
+   "excess_ann_pct": 7.25,
+   "tracking_error_ann_pct": 14.18,
+   "information_ratio": 0.51
+  },
+  "D1T0_vs_index": {
+   "excess_ann_pct": 9.43,
+   "tracking_error_ann_pct": 15.02,
+   "information_ratio": 0.63
+  },
+  "TRANSPARENT_vs_index": {
+   "excess_ann_pct": 10.15,
+   "tracking_error_ann_pct": 15.07,
+   "information_ratio": 0.67
+  }
+ }
+}

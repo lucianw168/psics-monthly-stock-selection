@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or evidence package, please cite it as below."
+title: "PSICS Monthly Stock Selection: Dissertation Reproducibility Package"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Tsz Fung
+version: 1.0.0
+date-released: 2026-08-29
+url: "https://github.com/lucianw168/psics-monthly-stock-selection"
+repository-code: "https://github.com/lucianw168/psics-monthly-stock-selection"
+keywords:
+  - quantitative finance
+  - A-shares
+  - state innovation
+  - stock selection
+  - predictive-state representation

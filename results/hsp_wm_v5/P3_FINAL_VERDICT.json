@@ -1,0 +1,45 @@
+{
+ "built_utc": "2026-08-17T07:07:12Z",
+ "round": "V5 P3 innovation optimization FINAL",
+ "partial_innov_ic": {
+  "905": {
+   "M1": 0.2339,
+   "data_incr": 0.0179
+  },
+  "1000": {
+   "M1": 0.288,
+   "data_incr": 0.0315
+  }
+ },
+ "engine": {
+  "905": {
+   "M1": 1.8739,
+   "base": 1.798,
+   "calmar": 0.5566
+  },
+  "1000": {
+   "M1": 3.2991,
+   "base": 3.1208,
+   "calmar": 1.8105
+  }
+ },
+ "own_null_199_same_engine": {
+  "905": {
+   "terminal_p": 0.91,
+   "calmar_p": 0.865,
+   "verdict": "FAIL - model satellites WORSE than random within structure"
+  },
+  "1000": {
+   "terminal_p": 0.105,
+   "calmar_p": 0.035,
+   "verdict": "PASS on pre-frozen primary stat (Calmar)"
+  }
+ },
+ "symmetric_conclusion": "池间异质性：世界模型卫星选股在中证1000以主统计量显著改善风险调整收益(Calmar 1.81 vs null 1.38, p=0.035, 终值p=0.105边缘)，其打板/龙虎榜/筹码数据净增量(+0.032偏相关IC)与价值兑现位置一致；在中证500劣于随机卫星，增量不成立。不得称跨池成功。",
+ "caveats": [
+  "retrospective conditional evidence (multi-round exploration)",
+  "199 perms, no 2-pool multiplicity correction",
+  "single interface (I2 core-sat), single exit (E5)",
+  "59-month sample"
+ ]
+}

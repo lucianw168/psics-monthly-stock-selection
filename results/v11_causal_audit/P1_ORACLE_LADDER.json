@@ -1,0 +1,62 @@
+{
+ "1000": {
+  "O0_A3": {
+   "terminal": 3.4426,
+   "mdd": -0.167,
+   "calmar": 1.7259,
+   "sat_ret_monthly": 0.0217,
+   "sat_innov": -0.1906
+  },
+  "O1_TRUE_INNOV": {
+   "terminal": 4.6159,
+   "mdd": -0.1372,
+   "calmar": 2.6829,
+   "sat_ret_monthly": 0.0412,
+   "sat_innov": -0.0279
+  },
+  "O2_TRUE_PATH": {
+   "terminal": 8.5418,
+   "mdd": -0.1098,
+   "calmar": 5.0245,
+   "sat_ret_monthly": 0.0793,
+   "sat_innov": -0.1146
+  },
+  "O3_TRUE_E5": {
+   "terminal": 10.0006,
+   "mdd": -0.1088,
+   "calmar": 5.5399,
+   "sat_ret_monthly": 0.0877,
+   "sat_innov": -0.1293
+  }
+ },
+ "905": {
+  "O0_A3": {
+   "terminal": 1.7033,
+   "mdd": -0.2824,
+   "calmar": 0.4083,
+   "sat_ret_monthly": 0.0098,
+   "sat_innov": -0.1699
+  },
+  "O1_TRUE_INNOV": {
+   "terminal": 2.2999,
+   "mdd": -0.1943,
+   "calmar": 0.9577,
+   "sat_ret_monthly": 0.0273,
+   "sat_innov": -0.0106
+  },
+  "O2_TRUE_PATH": {
+   "terminal": 4.1297,
+   "mdd": -0.1255,
+   "calmar": 2.6871,
+   "sat_ret_monthly": 0.0646,
+   "sat_innov": -0.1037
+  },
+  "O3_TRUE_E5": {
+   "terminal": 4.5487,
+   "mdd": -0.1331,
+   "calmar": 2.7349,
+   "sat_ret_monthly": 0.0721,
+   "sat_innov": -0.1047
+  }
+ }
+}

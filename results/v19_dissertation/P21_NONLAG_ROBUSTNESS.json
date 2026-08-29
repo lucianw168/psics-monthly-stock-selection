@@ -1,0 +1,875 @@
+{
+  "generated_utc": "2026-08-29T05:52:21.563285+00:00",
+  "scope": "Read-only recombination of frozen artifacts; no model fit, parameter selection, portfolio rerun, or dissertation edit.",
+  "method_limits": {
+    "snapshot_exclusion": "The exclusion tables condition the observed monthly return sample; a future engine stage is required to simulate carrying the prior portfolio through a skipped rebalance.",
+    "exposure_twin": "The twin is an accounting comparator using the strategy's observed end-of-day equity share, the official close-to-close total-return index return, and zero cash yield; it is not an independently implementable timing strategy."
+  },
+  "pools": {
+    "1000": {
+      "constituent_snapshot_provenance": {
+        "source_field": "Tushare index_weight.trade_date",
+        "asof_rule": "snapshot composition is applied on [trade_date, next trade_date), never before the snapshot date",
+        "n_decision_dates": 59,
+        "n_decisions_on_snapshot_date": 14,
+        "same_day_dates": [
+          "2021-04-30",
+          "2022-05-31",
+          "2022-08-31",
+          "2023-03-31",
+          "2023-07-31",
+          "2023-10-31",
+          "2024-01-31",
+          "2024-02-29",
+          "2024-06-28",
+          "2024-08-30",
+          "2024-12-31",
+          "2025-07-31",
+          "2025-10-31",
+          "2025-11-28"
+        ],
+        "caveat": "trade_date is treated as the effective observation date; a separate announcement timestamp is not available in the local archive",
+        "weight_file": "data/monthly_sector_wm_v1/raw_tushare/index_weight_000852.csv",
+        "weight_file_sha256": "c6a7beea82e1fd8bb70d051c17445c2017d1dd4b356151210fecffa3ec1540b3",
+        "same_day_set_comparisons": [
+          {
+            "decision_and_snapshot_date": "2021-04-30",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2021-03-31",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2022-05-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2022-04-29",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2022-08-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2022-07-29",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-03-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-02-28",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-07-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-06-30",
+            "n_constituents": 1000,
+            "n_added": 1,
+            "n_dropped": 1,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-10-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-09-28",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-01-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-12-29",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-02-29",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-01-31",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-06-28",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-05-31",
+            "n_constituents": 1000,
+            "n_added": 100,
+            "n_dropped": 100,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-08-30",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-07-31",
+            "n_constituents": 1000,
+            "n_added": 2,
+            "n_dropped": 2,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-12-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-11-29",
+            "n_constituents": 1000,
+            "n_added": 100,
+            "n_dropped": 100,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-07-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-06-30",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-10-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-09-30",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-11-28",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-10-31",
+            "n_constituents": 1000,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          }
+        ],
+        "n_same_day_snapshots_with_membership_set_change": 4,
+        "same_day_dates_with_membership_set_change": [
+          "2023-07-31",
+          "2024-06-28",
+          "2024-08-30",
+          "2024-12-31"
+        ]
+      },
+      "snapshot_collision_diagnostics": {
+        "exclude_all_same_day_snapshot_decisions": {
+          "label": "Exclude the ensuing return month after every decision/snapshot collision",
+          "interpretation": "Conditional monthly-return diagnostic only; it is not a continuous tradable counterfactual NAV and no terminal wealth is reported.",
+          "signal_dates_excluded": [
+            "2021-04-30",
+            "2022-05-31",
+            "2022-08-31",
+            "2023-03-31",
+            "2023-07-31",
+            "2023-10-31",
+            "2024-01-31",
+            "2024-02-29",
+            "2024-06-28",
+            "2024-08-30",
+            "2024-12-31",
+            "2025-07-31",
+            "2025-10-31",
+            "2025-11-28"
+          ],
+          "ensuing_return_month_ends_excluded": [
+            "2021-05-31",
+            "2022-06-30",
+            "2022-09-30",
+            "2023-04-30",
+            "2023-08-31",
+            "2023-11-30",
+            "2024-02-29",
+            "2024-03-31",
+            "2024-07-31",
+            "2024-09-30",
+            "2025-01-31",
+            "2025-08-31",
+            "2025-11-30",
+            "2025-12-31"
+          ],
+          "n_months_original": 59,
+          "n_months_excluded": 14,
+          "n_months_remaining": 45,
+          "strategy_mean_pct_per_month": 2.0987,
+          "benchmark_mean_pct_per_month": -0.2611,
+          "active_mean_pct_per_month": 2.3597,
+          "active_arithmetic_annualized_pct": 28.317,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 2.3597,
+              "ci95_pct_per_month": [
+                1.2568,
+                3.5271
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 2.3597,
+              "ci95_pct_per_month": [
+                1.5775,
+                3.1652
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 2.3597,
+              "ci95_pct_per_month": [
+                1.6378,
+                3.0864
+              ]
+            }
+          }
+        },
+        "exclude_only_actual_membership_set_changes": {
+          "label": "Exclude only ensuing months after collisions where constituents changed",
+          "interpretation": "Conditional monthly-return diagnostic only; it is not a continuous tradable counterfactual NAV and no terminal wealth is reported.",
+          "signal_dates_excluded": [
+            "2023-07-31",
+            "2024-06-28",
+            "2024-08-30",
+            "2024-12-31"
+          ],
+          "ensuing_return_month_ends_excluded": [
+            "2023-08-31",
+            "2024-07-31",
+            "2024-09-30",
+            "2025-01-31"
+          ],
+          "n_months_original": 59,
+          "n_months_excluded": 4,
+          "n_months_remaining": 55,
+          "strategy_mean_pct_per_month": 2.18,
+          "benchmark_mean_pct_per_month": 0.414,
+          "active_mean_pct_per_month": 1.7661,
+          "active_arithmetic_annualized_pct": 21.1931,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 1.7661,
+              "ci95_pct_per_month": [
+                0.6427,
+                2.8805
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 1.7661,
+              "ci95_pct_per_month": [
+                0.7803,
+                2.6665
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 1.7661,
+              "ci95_pct_per_month": [
+                0.9212,
+                2.5097
+              ]
+            }
+          }
+        }
+      },
+      "official_close_total_return_benchmark": {
+        "construction": "Official close-only total-return index, normalized at the same synthetic pre-investment date as the strategy ledger.",
+        "window": [
+          "2021-01-28",
+          "2025-12-29"
+        ],
+        "terminal": 1.2568,
+        "cagr_pct": 4.76,
+        "vol_ann_pct": 23.9,
+        "mdd_pct": -45.58,
+        "calmar": 0.104,
+        "monthly_win_rate": 0.5254
+      },
+      "official_total_return_exposure_matched_twin": {
+        "construction": "Daily official close-to-close total-return-index return times the strategy's lagged end-of-day equity share; cash return = 0; normalized on the first engine ledger date.",
+        "average_equity_share": 0.8049,
+        "window": [
+          "2021-01-29",
+          "2025-12-29"
+        ],
+        "terminal": 1.5275,
+        "cagr_pct": 9.0,
+        "vol_ann_pct": 20.12,
+        "mdd_pct": -33.69,
+        "calmar": 0.267,
+        "monthly_win_rate": 0.5424,
+        "strategy_minus_twin": {
+          "n_months": 59,
+          "active_mean_pct_per_month": 1.3585,
+          "active_arithmetic_annualized_pct": 16.3022,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 1.3585,
+              "ci95_pct_per_month": [
+                0.4769,
+                2.2726
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 1.3585,
+              "ci95_pct_per_month": [
+                0.598,
+                2.079
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 1.3585,
+              "ci95_pct_per_month": [
+                0.6372,
+                2.0977
+              ]
+            }
+          }
+        }
+      }
+    },
+    "905": {
+      "constituent_snapshot_provenance": {
+        "source_field": "Tushare index_weight.trade_date",
+        "asof_rule": "snapshot composition is applied on [trade_date, next trade_date), never before the snapshot date",
+        "n_decision_dates": 59,
+        "n_decisions_on_snapshot_date": 14,
+        "same_day_dates": [
+          "2021-04-30",
+          "2022-05-31",
+          "2022-08-31",
+          "2023-03-31",
+          "2023-07-31",
+          "2023-10-31",
+          "2024-01-31",
+          "2024-02-29",
+          "2024-06-28",
+          "2024-08-30",
+          "2024-12-31",
+          "2025-07-31",
+          "2025-10-31",
+          "2025-11-28"
+        ],
+        "caveat": "trade_date is treated as the effective observation date; a separate announcement timestamp is not available in the local archive",
+        "weight_file": "data/monthly_sector_wm_v1/raw_tushare/index_weight_000905.csv",
+        "weight_file_sha256": "5ee63e01f48a5340d640ba23591c60ce73eec2cc96037b07417a21103d8e29ac",
+        "same_day_set_comparisons": [
+          {
+            "decision_and_snapshot_date": "2021-04-30",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2021-03-31",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2022-05-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2022-04-29",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2022-08-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2022-07-29",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-03-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-02-28",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-07-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-06-30",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2023-10-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-09-28",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-01-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2023-12-29",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-02-29",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-01-31",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-06-28",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-05-31",
+            "n_constituents": 500,
+            "n_added": 50,
+            "n_dropped": 50,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-08-30",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-07-31",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2024-12-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2024-11-29",
+            "n_constituents": 500,
+            "n_added": 50,
+            "n_dropped": 50,
+            "membership_set_changed": true,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-07-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-06-30",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-10-31",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-09-30",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          },
+          {
+            "decision_and_snapshot_date": "2025-11-28",
+            "snapshot_present": true,
+            "prior_snapshot_date": "2025-10-31",
+            "n_constituents": 500,
+            "n_added": 0,
+            "n_dropped": 0,
+            "membership_set_changed": false,
+            "added_codes": [],
+            "dropped_codes": [],
+            "stock_code_lists_redacted": true
+          }
+        ],
+        "n_same_day_snapshots_with_membership_set_change": 2,
+        "same_day_dates_with_membership_set_change": [
+          "2024-06-28",
+          "2024-12-31"
+        ]
+      },
+      "snapshot_collision_diagnostics": {
+        "exclude_all_same_day_snapshot_decisions": {
+          "label": "Exclude the ensuing return month after every decision/snapshot collision",
+          "interpretation": "Conditional monthly-return diagnostic only; it is not a continuous tradable counterfactual NAV and no terminal wealth is reported.",
+          "signal_dates_excluded": [
+            "2021-04-30",
+            "2022-05-31",
+            "2022-08-31",
+            "2023-03-31",
+            "2023-07-31",
+            "2023-10-31",
+            "2024-01-31",
+            "2024-02-29",
+            "2024-06-28",
+            "2024-08-30",
+            "2024-12-31",
+            "2025-07-31",
+            "2025-10-31",
+            "2025-11-28"
+          ],
+          "ensuing_return_month_ends_excluded": [
+            "2021-05-31",
+            "2022-06-30",
+            "2022-09-30",
+            "2023-04-30",
+            "2023-08-31",
+            "2023-11-30",
+            "2024-02-29",
+            "2024-03-31",
+            "2024-07-31",
+            "2024-09-30",
+            "2025-01-31",
+            "2025-08-31",
+            "2025-11-30",
+            "2025-12-31"
+          ],
+          "n_months_original": 59,
+          "n_months_excluded": 14,
+          "n_months_remaining": 45,
+          "strategy_mean_pct_per_month": 0.6367,
+          "benchmark_mean_pct_per_month": -0.2594,
+          "active_mean_pct_per_month": 0.896,
+          "active_arithmetic_annualized_pct": 10.7526,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 0.896,
+              "ci95_pct_per_month": [
+                -0.1388,
+                2.0126
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 0.896,
+              "ci95_pct_per_month": [
+                -0.1051,
+                1.8959
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 0.896,
+              "ci95_pct_per_month": [
+                0.0184,
+                1.7909
+              ]
+            }
+          }
+        },
+        "exclude_only_actual_membership_set_changes": {
+          "label": "Exclude only ensuing months after collisions where constituents changed",
+          "interpretation": "Conditional monthly-return diagnostic only; it is not a continuous tradable counterfactual NAV and no terminal wealth is reported.",
+          "signal_dates_excluded": [
+            "2024-06-28",
+            "2024-12-31"
+          ],
+          "ensuing_return_month_ends_excluded": [
+            "2024-07-31",
+            "2025-01-31"
+          ],
+          "n_months_original": 59,
+          "n_months_excluded": 2,
+          "n_months_remaining": 57,
+          "strategy_mean_pct_per_month": 1.1987,
+          "benchmark_mean_pct_per_month": 0.661,
+          "active_mean_pct_per_month": 0.5377,
+          "active_arithmetic_annualized_pct": 6.4526,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 0.5377,
+              "ci95_pct_per_month": [
+                -0.3861,
+                1.4585
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 0.5377,
+              "ci95_pct_per_month": [
+                -0.3561,
+                1.3679
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 0.5377,
+              "ci95_pct_per_month": [
+                -0.1243,
+                1.2094
+              ]
+            }
+          }
+        }
+      },
+      "official_close_total_return_benchmark": {
+        "construction": "Official close-only total-return index, normalized at the same synthetic pre-investment date as the strategy ledger.",
+        "window": [
+          "2021-01-28",
+          "2025-12-29"
+        ],
+        "terminal": 1.2606,
+        "cagr_pct": 4.82,
+        "vol_ann_pct": 21.02,
+        "mdd_pct": -39.63,
+        "calmar": 0.122,
+        "monthly_win_rate": 0.4576
+      },
+      "official_total_return_exposure_matched_twin": {
+        "construction": "Daily official close-to-close total-return-index return times the strategy's lagged end-of-day equity share; cash return = 0; normalized on the first engine ledger date.",
+        "average_equity_share": 0.8393,
+        "window": [
+          "2021-01-29",
+          "2025-12-29"
+        ],
+        "terminal": 1.4328,
+        "cagr_pct": 7.59,
+        "vol_ann_pct": 19.11,
+        "mdd_pct": -33.4,
+        "calmar": 0.227,
+        "monthly_win_rate": 0.5085,
+        "strategy_minus_twin": {
+          "n_months": 59,
+          "active_mean_pct_per_month": 0.2903,
+          "active_arithmetic_annualized_pct": 3.4836,
+          "active_block_bootstrap": {
+            "3": {
+              "n_draws": 10000,
+              "block_months": 3,
+              "mean_pct_per_month": 0.2903,
+              "ci95_pct_per_month": [
+                -0.4598,
+                1.1141
+              ]
+            },
+            "6": {
+              "n_draws": 10000,
+              "block_months": 6,
+              "mean_pct_per_month": 0.2903,
+              "ci95_pct_per_month": [
+                -0.4527,
+                1.0426
+              ]
+            },
+            "12": {
+              "n_draws": 10000,
+              "block_months": 12,
+              "mean_pct_per_month": 0.2903,
+              "ci95_pct_per_month": [
+                -0.4032,
+                1.0023
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "hfq_factor_audit": {
+    "assessment": "PIT_COMPATIBLE_CURRENT_VINTAGE_NOT_VINTAGE_PROVEN",
+    "source_and_vintage": {
+      "vendor_endpoint": "akshare.stock_zh_a_daily(adjust='hfq-factor')  [source: sina]",
+      "akshare_version": "1.18.64",
+      "pulled_at": "2026-07-14 (this session)",
+      "file": "data/ashare_p0/adj_factor_true/hfq_factors.parquet",
+      "sha256": "73ea860a26dc84383023e0e82817242426a67f2db34db56961048b743254ff07",
+      "n_codes": 5232,
+      "n_factor_rows": 61019,
+      "semantics": "PIT-COMPATIBLE SNAPSHOT (NOT asserted PIT-safe). Backward (hfq) factor: fixed on the corporate-action effective date, not rebased by later actions. qfq is FORBIDDEN (it rebases the whole history on every new action = future information).",
+      "known_gap": "[REDACTED_CODE] (CDR) — sina has no hfq factor. Excluded, tracked in A5."
+    },
+    "download_summary": {
+      "n_codes": 5233,
+      "n_ok": 5232,
+      "n_fail": 1,
+      "n_factor_rows": 61019,
+      "elapsed_s": 454,
+      "fails": {
+        "[REDACTED_CODE]": "ValueError:sina hfq factor not available"
+      }
+    },
+    "local_asof_application": {
+      "rows_with_future_factor": 0,
+      "rows_backfilled_from_future": 0,
+      "coverage": 0.9999,
+      "PASS": true
+    },
+    "lifecycle_segmentation": {
+      "long_halt_threshold_td": 60,
+      "codes_multi_segment": 1336,
+      "total_segments": 7193,
+      "note": "every rolling window MUST reset at a segment boundary (long halt / relisting / ticker reuse)."
+    },
+    "independent_vendor_return_check": {
+      "endpoint_S1": "sina  stock_zh_a_daily(adjust='hfq-factor')",
+      "endpoint_S2": "baostock  query_history_k_data_plus(adjustflag='1' = hfq)  [independent vendor, NOT sina]",
+      "stocks_requested": 130,
+      "stocks_fetched": 130,
+      "stocks_missing": 0,
+      "overlapping_days": 345870,
+      "days_per_stock_median": 2706,
+      "tolerance": "price-aware 5-sigma: max(0.001, 0.0204/prev_close)",
+      "median_abs_diff": 0.0,
+      "p99_abs_diff": 0.000472,
+      "frac_exceeding_tol": 0.00012,
+      "PASS": true
+    },
+    "corporate_action_day_check": {
+      "n_action_days": 1221,
+      "meets_min_100": true,
+      "median_abs_diff": 0.0,
+      "p99_abs_diff": 0.001279,
+      "frac_exceeding_tol": 0.00164,
+      "max_abs_diff": 0.00584,
+      "PASS": true
+    },
+    "canonical_panel_coverage": {
+      "rows": 13075641,
+      "codes": 5233,
+      "baostock_codes": 5101,
+      "preclose_coverage": 0.9876,
+      "isST_coverage": 0.9876,
+      "tradestatus_coverage": 0.9876,
+      "isST_rate_where_known": 0.02551
+    },
+    "canonical_rows_without_factor": {
+      "rows": 1357,
+      "codes": [
+        "[REDACTED_CODE]"
+      ],
+      "action": "adj_valid=0 -> forced untradeable in labels; a label can no longer be 'ok' with a NaN return ([REDACTED_CODE] produced 1,351 such rows in v1, and G8 passed because NaN > 1e-9 is False)."
+    },
+    "what_is_established": "Within the downloaded current-vintage hfq table, factors are joined backward by effective date, no future-dated factor is applied or backfilled, and adjusted returns closely agree with a second current-vintage vendor, including sampled corporate-action dates.",
+    "what_is_not_established": "Neither vendor source is a historical vintage archive.  These checks therefore do not prove that the factor values available on each past decision date were identical to the values retrieved in 2026.",
+    "minimum_stronger_test": "Construct a causal running factor from raw closes and contemporaneous official preclose_off on each action date, then rebuild price-derived features and rerun the frozen walk-forward strategy.",
+    "hashes": {
+      "hfq_factors_parquet": "73ea860a26dc84383023e0e82817242426a67f2db34db56961048b743254ff07",
+      "factor_applied_with_segments_parquet": "ece6154ed793835f501fd4e47d920bbdedd0338cde4c658b462292ab4ce9a661",
+      "factor_audit_json": "cf7c230555fe46fd7ccdc44b0bd723866eb58e002a97ccd4965da92646a33789",
+      "canonical_v2_builder": "bd063321caf7dfdd4f5e84b396024373d8ab710140f55afd8881e38e94029310",
+      "canonical_v2_audit_json": "161f3e1605f8d2bc220dd11106fe47df0bedd30ae4ba09c99fbaa8df39cff9de"
+    }
+  },
+  "input_hashes": {
+    "P20_REVISION_AUDIT": "2fa5195a3284f1c9d001e92cb6d6bdd9d8be58509d5a41b328e703a16910fc2b",
+    "official_total_return_benchmark": "e13b979455def864acea0d7e50657a782288847c3091da02fddfdfe2ef0bfff2"
+  }
+}

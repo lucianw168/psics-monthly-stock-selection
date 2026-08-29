@@ -1,0 +1,13 @@
+{
+  "name": "psics-dissertation-builder",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node main.js revision",
+    "architecture": "node s15_polish_architecture.js"
+  },
+  "dependencies": {
+    "docx": "9.7.1",
+    "sharp": "0.35.4"
+  }
+}

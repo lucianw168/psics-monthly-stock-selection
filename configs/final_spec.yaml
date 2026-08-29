@@ -1,0 +1,73 @@
+project:
+  name: Predictive State-Innovation Core-Satellite Strategy
+  acronym: PSICS
+  evidence_type: retrospective_final_specification
+  universes: [CSI_1000, CSI_500]
+
+sample:
+  feature_start: 2019-04-01
+  evaluation_start: 2021-01-01
+  evaluation_end: 2025-12-31
+  decision_frequency: month_end
+  signal_time: after_close
+  entry: next_fillable_open
+
+state_model:
+  feature_count: 71
+  target: mean_next_four_weekly_composite_states_minus_current_state
+  estimator: sklearn_hist_gradient_boosting_regressor
+  max_depth: 3
+  max_iter: 150
+  learning_rate: 0.08
+  seeds: [0, 1, 2]
+  refit: monthly_walk_forward
+  embargo_weekly_anchors: 5
+
+portfolio:
+  holdings: 20
+  equal_weight: true
+  sector_gate_top_n: 4
+  low_volatility_core: 14
+  model_satellites: 6
+  core_max_per_sector: 4
+  satellite_max_per_sector: 2
+  fallback: deterministic_low_volatility
+  take_profit:
+    threshold: 0.10
+    confirmation: close
+    sale: next_fillable_open
+  stop_loss: null
+  settlement: T_plus_1
+
+execution:
+  fill_price: raw_open
+  valuation_convention: raw_price_times_daily_adjustment_factor
+  one_way_cost_bps: 12.5
+  sensitivity_cost_bps: 25.0
+  suspension_and_price_limits: enforced
+  market_impact: not_modelled
+  stamp_duty: not_separately_modelled
+
+inference:
+  primary_strategy_metric: calmar_ratio
+  permutation_replicates: 199
+  permutation_p_value: add_one
+  bootstrap_draws: 10000
+  bootstrap_blocks_months: [3, 6, 12]
+  family_wise_control_for_full_development_history: false
+
+information_time_sensitivities:
+  explanatory_feature_lags_trading_days: [1, 2]
+  snapshot_collision_decisions: 14
+  snapshot_collision_rule: preceding_available_snapshot
+  industry_history: current_vintage_effective_dates_not_announcement_time_pit
+  corporate_action_factor: forward_recursive_from_vendor_reported_preclose
+  strict_point_in_time_certified: false
+
+world_model_extension:
+  status: exploratory
+  input_window_trading_days: 60
+  horizons_trading_days: [5, 10, 15, 20]
+  encoder: hierarchical_temporal_convolution
+  target_encoder_ema: 0.996
+  task_aware_auxiliaries: [barrier_first, return_quantiles, mfe, mae, event_time]

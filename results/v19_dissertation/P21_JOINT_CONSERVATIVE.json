@@ -1,0 +1,239 @@
+{
+ "scope": "P21 joint conservative sensitivity.\n\nCombines, in one full refit/reselection/replay arm:\n  * every explanatory input at T-1;\n  * prior-snapshot constituents on the 14 decision/snapshot collision dates;\n  * SW2021 effective-date industry classifications observable by T-1\n    (implemented as the interval active on the prior trading day, UNKNOWN kept);\n  * forward-recursive factors using contemporaneous vendor pre-close; and\n  * the same vendor-preclose limit ecology.\n\nThe arm is intentionally conservative and is reported separately from all\none-factor sensitivities.  It is not a fully vintage-PIT claim: no historical\nannouncement/version archive exists for the SW classification and T-1 use\ncannot prove the original vendor vintages of cyq_perf, LHB or money-flow files.\n",
+ "vintage_boundary": "T-1 mitigates publication-lag risk but does not create missing vendor revision archives for cyq_perf/chip, LHB, money-flow or SW classification. This is a joint conservative sensitivity, not proof of full data-vintage PIT.",
+ "full_data_vintage_PIT_claim": false,
+ "membership_audit": {
+  "industry": {
+   "source": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/audit_sw2021_index_member_raw.parquet",
+   "clock": "classification effective at source S=T-1; assumed usable at decision T under one-trading-day lag; interval rule applied once (not T-2)",
+   "announcement_time_PIT_claim": false
+  },
+  "snapshot_rule": "on all 14 decision/snapshot collisions, target candidate flags are copied from the preceding trading-day/prior snapshot composition; dropped names absent from the current grid are appended",
+  "n_collision_dates": 14,
+  "collision_details": [
+   {
+    "decision_date": "2021-04-30",
+    "prior_trading_date": "2021-04-29",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2022-05-31",
+    "prior_trading_date": "2022-05-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2022-08-31",
+    "prior_trading_date": "2022-08-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2023-03-31",
+    "prior_trading_date": "2023-03-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2023-07-31",
+    "prior_trading_date": "2023-07-28",
+    "rows_appended_for_dropped_names": 1,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2023-10-31",
+    "prior_trading_date": "2023-10-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2024-01-31",
+    "prior_trading_date": "2024-01-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2024-02-29",
+    "prior_trading_date": "2024-02-28",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2024-06-28",
+    "prior_trading_date": "2024-06-27",
+    "rows_appended_for_dropped_names": 93,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2024-08-30",
+    "prior_trading_date": "2024-08-29",
+    "rows_appended_for_dropped_names": 2,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2024-12-31",
+    "prior_trading_date": "2024-12-30",
+    "rows_appended_for_dropped_names": 96,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2025-07-31",
+    "prior_trading_date": "2025-07-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2025-10-31",
+    "prior_trading_date": "2025-10-30",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   },
+   {
+    "decision_date": "2025-11-28",
+    "prior_trading_date": "2025-11-27",
+    "rows_appended_for_dropped_names": 0,
+    "prior_member_counts": {
+     "905": 500,
+     "1000": 1000
+    }
+   }
+  ],
+  "candidate_industry_resolved_directly_by_code_source_date": true,
+  "candidate_source_clock_rows_materialized": 113,
+  "candidate_source_clock_rows_with_known_industry": 112,
+  "joint_grid_rows": 2548805,
+  "duplicates": 0
+ },
+ "stock_audit": {
+  "source_clock": "target anchors T plus explanatory source dates T-1",
+  "n_source_dates": 656,
+  "source_date_min": "2019-04-02",
+  "source_date_max": "2025-12-26",
+  "rows": 2926551,
+  "study_universe_rows": 1545786,
+  "missing_causal_values_by_feature": {
+   "mom_5": 1174,
+   "mom_20": 4730,
+   "px_vs_ma20": 2146,
+   "pos_in_20d_range": 2160,
+   "pct_from_20d_high": 2146,
+   "vol20": 2355,
+   "vol60": 7113
+  },
+  "outside_universe_current_vintage_rows_retained_but_unused_for_divergence": 1380765,
+  "divergence_reference": "within-source-study-pool; no outside-universe current-vintage rank enters the model",
+  "industry_classified_fraction": 0.9558985987259405,
+  "industry_changed_known_rows": 59510,
+  "time_series_grouping": "code only; segment_id never resets rolling windows",
+  "cross_segment_pairs": 2,
+  "cross_segment_return_max_abs_error": 0.0
+ },
+ "causal_label_audit": {
+  "905": {
+   "lagged_rows": 164000,
+   "causal_target_rows": 164000,
+   "lagged_rows_with_causal_o_state": 159406,
+   "lagged_candidate_keys_missing_from_joint_target_panel": 0,
+   "old_frozen_hfq_o_state_replaced_rows": 159210,
+   "label_definition": "joint prior-snapshot causal o_state(T; mean cur at T+1..T+4 anchors) minus causal cur(T-1)"
+  },
+  "1000": {
+   "lagged_rows": 328000,
+   "causal_target_rows": 328000,
+   "lagged_rows_with_causal_o_state": 318276,
+   "lagged_candidate_keys_missing_from_joint_target_panel": 0,
+   "old_frozen_hfq_o_state_replaced_rows": 318082,
+   "label_definition": "joint prior-snapshot causal o_state(T; mean cur at T+1..T+4 anchors) minus causal cur(T-1)"
+  }
+ },
+ "table_audit": {
+  "pool_industry_rows": 105422,
+  "market_rows": 3398,
+  "sector_event_rows": 105422,
+  "factor_time_series_grouping": "code-only continuous",
+  "contemporaneous_vendor_preclose_limit_ecology": true,
+  "historical_vendor_vintage_archive": false
+ },
+ "pools": {
+  "1000": {
+   "pool": "1000",
+   "lag_trading_days": 1,
+   "variant": "joint_conservative",
+   "n_months": 59,
+   "min_names": 20,
+   "max_names": 20,
+   "picks_sha256": "1c7ec4769b8ad7ac424e72c02a3952d004a459c44f580377f4987913065c30e2",
+   "causal_engine_12p5bp": {
+    "terminal": 2.5918,
+    "cagr": 0.2154,
+    "mdd_daily": -0.2518,
+    "calmar": 0.8557,
+    "sharpe_m": 0.946,
+    "n_trades": 2250,
+    "n_buy_unfilled": 4,
+    "n_limit_up_refused": 4
+   },
+   "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_joint_conservative_1000.parquet"
+  },
+  "905": {
+   "pool": "905",
+   "lag_trading_days": 1,
+   "variant": "joint_conservative",
+   "n_months": 59,
+   "min_names": 20,
+   "max_names": 20,
+   "picks_sha256": "a507b9e15e282a08daa60ee388a64f0e80c340a383708bfdeffd26a0a603c8ed",
+   "causal_engine_12p5bp": {
+    "terminal": 1.7683,
+    "cagr": 0.1239,
+    "mdd_daily": -0.2521,
+    "calmar": 0.4915,
+    "sharpe_m": 0.651,
+    "n_trades": 2208,
+    "n_buy_unfilled": 2,
+    "n_limit_up_refused": 1
+   },
+   "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_joint_conservative_905.parquet"
+  }
+ }
+}

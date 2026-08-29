@@ -1,0 +1,50 @@
+{
+ "1000": {
+  "n_null": 199,
+  "REAL_LAT": [
+   3.9336,
+   2.6734
+  ],
+  "REAL_F5": [
+   3.9052,
+   3.8467
+  ],
+  "delta_term_real": 0.0284,
+  "delta_term_null_med": -0.0636,
+  "p_delta_term": 0.17,
+  "delta_calmar_real": -1.1733,
+  "p_delta_calmar": 1.0,
+  "p_labelinfo_term": 0.005,
+  "labelinfo_null_med_term": 2.928,
+  "p_labelinfo_calmar": 0.005,
+  "labelinfo_null_med_calmar": 1.559
+ },
+ "905": {
+  "n_null": 199,
+  "REAL_LAT": [
+   1.7368,
+   0.4247
+  ],
+  "REAL_F5": [
+   1.7176,
+   0.3993
+  ],
+  "delta_term_real": 0.0192,
+  "delta_term_null_med": 0.0146,
+  "p_delta_term": 0.48,
+  "delta_calmar_real": 0.0254,
+  "p_delta_calmar": 0.51,
+  "p_labelinfo_term": 1.0,
+  "labelinfo_null_med_term": 1.971,
+  "p_labelinfo_calmar": 1.0,
+  "labelinfo_null_med_calmar": 0.654
+ },
+ "VERDICT": {
+  "latent_increment_claimable": false,
+  "reason": "p_delta_term 1000=0.170 (gate 0.05); 905=0.480",
+  "fusion_readout_label_info": {
+   "1000": "p=0.005/0.005 (floor)",
+   "905": "p=1.000/1.000"
+  }
+ }
+}

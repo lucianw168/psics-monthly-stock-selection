@@ -1,0 +1,44 @@
+{
+ "1000": {
+  "n_null": 199,
+  "REAL_LAT": [
+   3.7905,
+   2.7846
+  ],
+  "REAL_F5": [
+   3.9052,
+   3.8467
+  ],
+  "delta_term_real": -0.1147,
+  "delta_term_null_med": -0.0523,
+  "p_delta_term": 0.765,
+  "delta_calmar_real": -1.0621,
+  "p_delta_calmar": 1.0,
+  "p_labelinfo_term": 0.005,
+  "labelinfo_null_med_term": 2.929,
+  "p_labelinfo_calmar": 0.005
+ },
+ "905": {
+  "n_null": 199,
+  "REAL_LAT": [
+   1.9136,
+   0.6087
+  ],
+  "REAL_F5": [
+   1.7176,
+   0.3993
+  ],
+  "delta_term_real": 0.196,
+  "delta_term_null_med": -0.0214,
+  "p_delta_term": 0.005,
+  "delta_calmar_real": 0.2094,
+  "p_delta_calmar": 0.005,
+  "p_labelinfo_term": 0.695,
+  "labelinfo_null_med_term": 1.937,
+  "p_labelinfo_calmar": 0.52
+ },
+ "VERDICT": {
+  "selection_caveat": "D1T0 chosen after reading the 2x2 grid (>=4 cells) - p is post-selection (audit flag)",
+  "claim": "one-pool nominal only"
+ }
+}

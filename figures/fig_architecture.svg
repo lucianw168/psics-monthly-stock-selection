@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1000" viewBox="0 0 1680 1000">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,6 L0,12 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1680" height="1000" fill="#ffffff"/>
+
+  <text x="55" y="62" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#0f172a">Panel A · PSICS (primary strategy)</text>
+
+  
+  <rect x="55" y="105" width="330" height="190" rx="24" fill="#dbeafe" stroke="#334155" stroke-width="4"/>
+  <text x="220" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="220" dy="0">Perception</tspan></text>
+  <text x="220" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="220" dy="0">71 aligned features</tspan><tspan x="220" dy="34">Stock · sector · market</tspan></text>
+
+  
+  <rect x="450" y="105" width="330" height="190" rx="24" fill="#dbeafe" stroke="#334155" stroke-width="4"/>
+  <text x="615" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="615" dy="0">Forecast</tspan></text>
+  <text x="615" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="615" dy="0">Gradient boosting</tspan><tspan x="615" dy="34">One-month innovation</tspan></text>
+
+  
+  <rect x="845" y="105" width="300" height="190" rx="24" fill="#e0f2fe" stroke="#334155" stroke-width="4"/>
+  <text x="995" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="995" dy="0">Sector gate</tspan></text>
+  <text x="995" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="995" dy="0">Four strongest sectors</tspan><tspan x="995" dy="34">Smoothed state rank</tspan></text>
+
+  <rect x="1210" y="105" width="415" height="190" rx="24" fill="#dcfce7" stroke="#334155" stroke-width="4"/>
+  <text x="1417.5" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="1417.5" dy="0">Portfolio</tspan></text>
+  <text x="1417.5" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="1417.5" dy="0">14 low-volatility core</tspan><tspan x="1417.5" dy="32">6 model-ranked satellites</tspan></text>
+  <text x="1417.5" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#9a3412"><tspan x="1417.5" dy="0">Learned score: 6 of 20</tspan></text>
+
+  <line x1="385" y1="200" x2="442" y2="200" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="780" y1="200" x2="837" y2="200" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="1145" y1="200" x2="1202" y2="200" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <rect x="275" y="342" width="1130" height="137" rx="24" fill="#f0fdf4" stroke="#334155" stroke-width="4"/>
+  <text x="840" y="389" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#172033"><tspan x="840" dy="0">Execution and risk interface</tspan></text>
+  <text x="840" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#172033"><tspan x="840" dy="0">Next-open fills · costs · price-limit rules · T+1</tspan><tspan x="840" dy="34">Close at +10% → sell at next fillable open · monthly reselection</tspan></text>
+  <line x1="1417" y1="295" x2="1417" y2="334" stroke="#475569" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <line x1="55" y1="522" x2="1625" y2="522" stroke="#cbd5e1" stroke-width="3"/>
+  <text x="55" y="580" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" fill="#7c5c00">Panel B · Exploratory self-supervised augmentation</text>
+
+  
+  <rect x="90" y="625" width="430" height="225" rx="24" fill="#fff7d6" stroke="#334155" stroke-width="4" stroke-dasharray="14 10"/>
+  <text x="305" y="689" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="305" dy="0">Sequence inputs</tspan></text>
+  <text x="305" y="749" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="305" dy="0">60-day stock, sector</tspan><tspan x="305" dy="34">and market histories</tspan></text>
+
+  
+  <rect x="625" y="625" width="430" height="225" rx="24" fill="#fff7d6" stroke="#334155" stroke-width="4" stroke-dasharray="14 10"/>
+  <text x="840" y="689" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="840" dy="0">JEPA encoders</tspan></text>
+  <text x="840" y="749" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="840" dy="0">Predict future latent states</tspan><tspan x="840" dy="34">without return labels</tspan></text>
+
+  
+  <rect x="1160" y="625" width="430" height="225" rx="24" fill="#fff7d6" stroke="#334155" stroke-width="4" stroke-dasharray="14 10"/>
+  <text x="1375" y="689" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#172033"><tspan x="1375" dy="0">Feature augmentation</tspan></text>
+  <text x="1375" y="749" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#172033"><tspan x="1375" dy="0">120 out-of-sample latents</tspan><tspan x="1375" dy="34">added to the same read-out</tspan></text>
+
+
+  <line x1="520" y1="738" x2="617" y2="738" stroke="#475569" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#arrow)"/>
+  <line x1="1055" y1="738" x2="1152" y2="738" stroke="#475569" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#arrow)"/>
+  <text x="840" y="928" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#475569"><tspan x="840" dy="0">Panel B is tested separately; it does not define the headline PSICS result.</tspan></text>
+</svg>

@@ -1,0 +1,16 @@
+{
+ "n_months": 59,
+ "A3_minus_transparent_monthly": 0.00172,
+ "date_block_bootstrap_ci95": [
+  -0.00317,
+  0.00581
+ ],
+ "ci_lower_gt_0": false,
+ "loyo_ann_active": {
+  "2021": 0.0113,
+  "2022": 0.046,
+  "2023": 0.0203,
+  "2024": 0.015,
+  "2025": 0.0106
+ }
+}

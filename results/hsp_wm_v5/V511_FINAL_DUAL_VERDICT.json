@@ -1,0 +1,89 @@
+{
+ "generated_by": "scripts/hsp_wm_v5/s8_v511_verdict.py",
+ "status_table": {
+  "CSI1000_conditional_alpha_candidate": "PASS",
+  "CSI1000_isomorphic_nullB": {
+   "p_calmar_PRIMARY": "<=0.005 (floor: REAL beat all 199; 95% upper bound on true p ~0.015)",
+   "p_terminal_SECONDARY": "<=0.005 (correlated with Calmar, same 199 nulls, NOT independent)",
+   "prior_nonisomorphic_gate": "earlier simplified-twin nullB gave p_calmar=0.035; machinery repaired to isomorphic and re-run - both rounds disclosed",
+   "establishes": "label informativeness ONLY (innov labels carry real information beyond cur); NOT a significant economic increment over the transparent base",
+   "nan_note": "permutation reallocates NaN label positions within (anchor x sector); group non-NaN counts preserved",
+   "REAL": {
+    "terminal": 3.4444,
+    "calmar": 1.8757,
+    "mddD": -0.1537
+   },
+   "null_median": {
+    "terminal": 2.7154,
+    "calmar": 1.2303
+   },
+   "isomorphism": "REAL twin picks == stored A3, asserted"
+  },
+  "CSI1000_aligned_direct": {
+   "A3": 3.4444,
+   "A4E": 3.0483,
+   "A3_beats_aligned_direct": true
+  },
+  "CSI1000_cost25bp": {
+   "A3": [
+    3.0173,
+    1.571
+   ],
+   "A1": [
+    2.3204,
+    0.9177
+   ],
+   "wording": "A3>A1 ranking survives flat 25bp/side; no impact/slippage model; increment vs transparent base remains non-significant at any cost"
+  },
+  "CSI1000_vs_transparent_base_bootstrap": {
+   "monthly_active": 0.00172,
+   "ci95": [
+    -0.00317,
+    0.00581
+   ],
+   "significant": false,
+   "loyo_all_positive": true,
+   "loyo_wording": "folds share ~80% of months - means 'no single year drives the sign', NOT independent robustness evidence"
+  },
+  "CSI905_isomorphic_nullB": {
+   "p_terminal": 1.0,
+   "p_calmar": 0.955,
+   "verdict": "HONEST FAIL - REAL below null median"
+  },
+  "dual_pool_claim": "FAIL (905 negative; scale-heterogeneity boundary is the dissertation finding)",
+  "symmetry_wording": "same machinery applied to both pools; realized contract coverage differs (905 3 missing/9 thin months vs 1000 2/1)",
+  "selection_caveat": "A3 was one of 6 pre-registered arms; NULLA and isonull test A3's own labels, not arm selection - dissertation must state arms were all reported, best arm highlighted",
+  "dynamics_WM_claim": "NOT MADE (A3 is F5-enhanced STATIC state-innovation head in WM-inspired core-satellite framework)"
+ },
+ "attribution": "WM increment = transparent base 3.121 -> 3.444 (Calmar 1.55 -> 1.88), NOT index -> 3.444",
+ "portfolio_contract_audit": {
+  "905": {
+   "n_decision_months_with_picks": 56,
+   "n_target_months_2021_2025": 59,
+   "missing_months": 3,
+   "min_picks_per_month": 17,
+   "months_below_20": 9,
+   "note": "engine equal-weights available picks; missing early months = insufficient training data (identical for REAL and all null replicates, p-values unaffected); strict fill-to-20 fallback NOT retrofitted to avoid changing the frozen A3 NAV - declared limitation"
+  },
+  "1000": {
+   "n_decision_months_with_picks": 57,
+   "n_target_months_2021_2025": 59,
+   "missing_months": 2,
+   "min_picks_per_month": 19,
+   "months_below_20": 1,
+   "note": "engine equal-weights available picks; missing early months = insufficient training data (identical for REAL and all null replicates, p-values unaffected); strict fill-to-20 fallback NOT retrofitted to avoid changing the frozen A3 NAV - declared limitation"
+  }
+ },
+ "sources_sha256_16": {
+  "iso_1000": "17baca0fc22c695d",
+  "iso_905": "acb0e38143c440ff",
+  "boot_1000": "a46f4d6c6fad86ab",
+  "cost25_1000": "ef51c2350b111af0",
+  "arms125_1000": "aa24e248a9cf4762",
+  "arms125_905": "75300c696d574e52",
+  "iso_raw_1000": "9c51b05f4182e976",
+  "iso_raw_905": "268a5885f4118e33",
+  "picks_1000": "ae5d9a03e20827d8",
+  "picks_905": "bbab848b3083af96"
+ }
+}

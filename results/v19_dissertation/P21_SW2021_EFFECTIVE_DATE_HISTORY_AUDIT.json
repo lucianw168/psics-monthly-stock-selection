@@ -1,0 +1,64 @@
+{
+ "verdict": "CURRENT_VINTAGE_EFFECTIVE_DATE_HISTORY_SENSITIVITY_NOT_ANNOUNCEMENT_PIT",
+ "queried_utc": "FROZEN_CACHE_MTIME_2026-08-29T06:45:28Z",
+ "provider": "Tushare Pro",
+ "apis": [
+  "index_classify(level=L1, src=SW2021)",
+  "index_member(index_code=<each of 31 L1 codes>)"
+ ],
+ "raw_response": {
+  "path": "data/v19_dissertation/p21_pit/audit_sw2021_index_member_raw.parquet",
+  "sha256": "0b4dd65f95c8a2a7c22c20e4116a6de452351b96d0fd45b3fd0aff83abdae9df",
+  "rows": 7740,
+  "distinct_L1": 31,
+  "distinct_codes": 5503,
+  "open_ended_current_rows": 5211,
+  "historical_exit_rows": 2529,
+  "minimum_in_date": "1990-12-10",
+  "maximum_in_date": "2026-08-27",
+  "maximum_out_date": "2026-08-24"
+ },
+ "interval_resolution": {
+  "active_rule": "in_date <= trading_date <= out_date; null out_date is open-ended",
+  "overlap_rule": "an active finite-out historical interval overrides an overlapping open/current row; open row takes over only after finite expiry; within same type latest in_date wins",
+  "member_code_dates_with_multiple_active_L1_records": 35980,
+  "share_of_mapped_member_code_dates_with_multiple_active_records": 0.014418512761265415,
+  "max_active_records_for_one_member_code_date": 2
+ },
+ "pools": {
+  "905": {
+   "member_code_dates": 849500,
+   "effective_interval_coverage": 0.9853949381989405,
+   "old_static_map_coverage": 0.9048298999411418,
+   "known_label_disagreement_share_of_all_member_dates": 0.023471453796350794,
+   "decision_date_coverage": 0.9815593220338983,
+   "median_UNKNOWN_names_per_decision_date": 7.0,
+   "known_label_disagreements_on_decision_dates": 369
+  },
+  "1000": {
+   "member_code_dates": 1699000,
+   "effective_interval_coverage": 0.9760506180105945,
+   "old_static_map_coverage": 0.8597680988816951,
+   "known_label_disagreement_share_of_all_member_dates": 0.029238375515008828,
+   "decision_date_coverage": 0.9685762711864406,
+   "median_UNKNOWN_names_per_decision_date": 23.0,
+   "known_label_disagreements_on_decision_dates": 925
+  }
+ },
+ "resolved_history": {
+  "codes_with_at_least_one_L1_change": 354,
+  "total_L1_change_events": 398,
+  "maximum_changes_for_one_code": 3
+ },
+ "availability_boundary": {
+  "what_is_observed": "effective in_date/out_date history returned by the provider at query time",
+  "what_is_not_observed": "historical announcement timestamps, historical API vintages, and whether a later provider correction altered an old interval",
+  "required_paper_language": "current-vintage vendor effective-date reconstruction; not announcement-time PIT",
+  "conservative_use_rule": "apply the classification known on the prior trading day in the information-lag sensitivity; never backward-fill a later class"
+ },
+ "why_previous_map_is_not_strict_PIT": {
+  "local_snapshot_window": "2026-01-19 to 2026-07-06 only",
+  "construction": "latest current-membership snapshot plus in_date masking",
+  "counterexample": "several 2026 snapshot L1 changes retained an old 1990s in_date, so in_date is not guaranteed to reset at every reclassification"
+ }
+}

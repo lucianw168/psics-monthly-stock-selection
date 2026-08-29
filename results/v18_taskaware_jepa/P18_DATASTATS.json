@@ -1,0 +1,104 @@
+{
+ "1000": {
+  "by_year": [
+   {
+    "year": 2019,
+    "rows": 37000,
+    "stocks": 1100,
+    "anchors": 37
+   },
+   {
+    "year": 2020,
+    "rows": 49000,
+    "stocks": 1110,
+    "anchors": 49
+   },
+   {
+    "year": 2021,
+    "rows": 48000,
+    "stocks": 1106,
+    "anchors": 48
+   },
+   {
+    "year": 2022,
+    "rows": 49000,
+    "stocks": 1101,
+    "anchors": 49
+   },
+   {
+    "year": 2023,
+    "rows": 48000,
+    "stocks": 1102,
+    "anchors": 48
+   },
+   {
+    "year": 2024,
+    "rows": 49000,
+    "stocks": 1206,
+    "anchors": 49
+   },
+   {
+    "year": 2025,
+    "rows": 48000,
+    "stocks": 1110,
+    "anchors": 48
+   }
+  ],
+  "total_rows": 328000,
+  "overall_feature_missing_pct": 3.42,
+  "chip_missing_pct": 0.0,
+  "sector_unknown_pct": 13.396,
+  "label_coverage_pct": 96.9
+ },
+ "905": {
+  "by_year": [
+   {
+    "year": 2019,
+    "rows": 18500,
+    "stocks": 550,
+    "anchors": 37
+   },
+   {
+    "year": 2020,
+    "rows": 24500,
+    "stocks": 551,
+    "anchors": 49
+   },
+   {
+    "year": 2021,
+    "rows": 24000,
+    "stocks": 554,
+    "anchors": 48
+   },
+   {
+    "year": 2022,
+    "rows": 24500,
+    "stocks": 550,
+    "anchors": 49
+   },
+   {
+    "year": 2023,
+    "rows": 24000,
+    "stocks": 550,
+    "anchors": 48
+   },
+   {
+    "year": 2024,
+    "rows": 24500,
+    "stocks": 598,
+    "anchors": 49
+   },
+   {
+    "year": 2025,
+    "rows": 24000,
+    "stocks": 550,
+    "anchors": 48
+   }
+  ],
+  "total_rows": 164000,
+  "overall_feature_missing_pct": 3.93,
+  "chip_missing_pct": 0.0,
+  "sector_unknown_pct": 8.994,
+  "label_coverage_pct": 97.0
+ }
+}

@@ -1,0 +1,830 @@
+{
+ "scope": "three-layer corporate-action audit: frozen-picks ledger; corrected-current-factor retrain; dual-study-universe causal-factor retrain. Corrected current and causal arms share PIT chip imputation, contemporaneous vendor-preclose limit ecology, model/interface and causal execution. To avoid a mixed all-market price reference, divergence_flow_minus_price_5 is recomputed within each source study pool for both arms. Current query is not a historical-vintage archive.",
+ "all_A_share_factor_rebuild": false,
+ "outside_dual_universe_divergence_rank_path": "not used; divergence rank is recomputed within source study pool in both matched arms",
+ "directly_rebuilt_price_features": [
+  "mom_5",
+  "mom_20",
+  "px_vs_ma20",
+  "pos_in_20d_range",
+  "pct_from_20d_high",
+  "vol20",
+  "vol60",
+  "rs_stock_vs_mkt_20",
+  "divergence_flow_minus_price_5"
+ ],
+ "recomputed_state_families": [
+  "X1,X2,X3,X4,X5,X6,X8 and X d5/d20",
+  "Z1,Z1b,Z2,Z6,Z8 and sector EWMA gate",
+  "M2,M7",
+  "cur,o_state,innov"
+ ],
+ "fixed_nonprice_inputs": [
+  "money-flow levels/slopes",
+  "turnover/amount",
+  "LHB",
+  "chip distribution",
+  "membership",
+  "official index returns"
+ ],
+ "corporate_action_factor_meta": {
+  "formula": "F_t=F_{t-1}*raw_close_{t-1}/preclose_off_t continuously within code; reset F=1 only at the first observation of a code; vendor-reported pre-close is complete after pair-level supplement",
+  "information_set": "Only same-day vendor-reported pre-close and prior raw close enter the recursion; the fields are retrieved in the current query and do not constitute a historical vendor-vintage archive.",
+  "factor_path_comparison_normalisation": "within each (code, segment_id), never code-only",
+  "rows": 4238140,
+  "vendor_preclose_original_local_coverage": 0.9897778270656468,
+  "preclose_supplement_rows_used": 43323,
+  "original_missing_preclose_vendor_jump_gt_1bp_rows": 184,
+  "original_missing_preclose_vendor_jump_gt_1pct_rows": 78,
+  "all_vendor_jump_action_gaps_filled": true,
+  "preclose_supplement_provenance": {
+   "fetched_utc": "2026-08-29T06:42:58Z",
+   "api": "Baostock query_history_k_data_plus(adjustflag=3).preclose; Tushare Pro daily.pre_close only as fallback",
+   "scope": "Only codes missing local canonical preclose_off; 2019-01-01 to 2025-12-31; one-time frozen cache; no pct_chg or adjusted-close inference",
+   "requested_codes": 39,
+   "requested_code_date_pairs": 43323,
+   "returned_codes": 39,
+   "all_original_missing_pairs_filled": true,
+   "baostock_primary": true,
+   "tushare_fallback_codes": [],
+   "rows": 43578,
+   "failures": [],
+   "sha256": "cb9d37970df7acd1c809281f5110c80450fa313ef962989b68d0dea8124ff00c"
+  },
+  "causal_factor_coverage": 1.0,
+  "vendor_preclose_reference_coverage": 1.0,
+  "n_transition_ratio_dev_gt_1bp": 50162,
+  "n_transition_ratio_dev_gt_10bp": 30530,
+  "n_transition_ratio_dev_gt_1pct": 8128,
+  "n_segments": 2715,
+  "factor_continuous_across_canonical_segment_boundaries": true,
+  "vendor_vs_causal_normalised_log_path_corr": 0.9993496029928197,
+  "causal_over_vendor_normalised_path_ratio_quantiles": {
+   "0.001": 0.9083937777722378,
+   "0.01": 0.965666234018394,
+   "0.5": 1.0,
+   "0.99": 1.016834114547391,
+   "0.999": 1.0648330058939097
+  },
+  "corporate_action_continuity_max_abs_error": 4.547473508864641e-13,
+  "source_execution_sha256": "0b70b97d1dc303ec3c8dbdc79d8f99bc3e451d56898185210bf701cc0dd6460f",
+  "output_sha256": "0c35acaa507a675d1f72f454241db6fc048a1599040b850e6c2493b15b669cda"
+ },
+ "causal_limit_ecology_audit": {
+  "rule": "limit_px=(same-day vendor-reported limit_ref, else same-day vendor-reported preclose_off)*(1+known limit_band); 0.998 tolerance; no previous raw-close proxy; current query is not a historical-vintage archive",
+  "rows": 4238140,
+  "official_reference_missing_rows": 0,
+  "limit_ref_source_counts": {
+   "official": 4194817,
+   "official_daily_preclose_p21_fill": 43323
+  },
+  "current_vintage_derived_limit_ref_rows_accepted": 0,
+  "causal_limitup_close_rows": 64698,
+  "causal_intraday_touch_rows": 102235,
+  "old_vs_causal_limitup_close_changed_rows": 722,
+  "old_vs_causal_intraday_touch_changed_rows": 875,
+  "old_vs_causal_first_board_changed_rows": 944,
+  "old_vs_causal_zhaban_changed_rows": 155
+ },
+ "days_since_limit_up_rebuilt_from_same_ecology": true,
+ "pools": {
+  "1000": {
+   "corrected_current_factor": {
+    "pool": "1000",
+    "lag_trading_days": 0,
+    "variant": "corrected_current_factor",
+    "n_months": 59,
+    "min_names": 20,
+    "max_names": 20,
+    "picks_sha256": "f543067c595028b2b712f42af6d693a6f423a07f9860d569dbe47e7c4ffa7767",
+    "native_current_vendor_engine_12p5bp": {
+     "terminal": 3.7166,
+     "cagr": 0.3086,
+     "mdd_daily": -0.1501,
+     "calmar": 2.056,
+     "sharpe_m": 1.434,
+     "n_trades": 2184,
+     "n_buy_unfilled": 6,
+     "n_limit_up_refused": 6
+    },
+    "matched_causal_engine_12p5bp": {
+     "terminal": 3.7137,
+     "cagr": 0.3084,
+     "mdd_daily": -0.1501,
+     "calmar": 2.0546,
+     "sharpe_m": 1.432,
+     "n_trades": 2184,
+     "n_buy_unfilled": 6,
+     "n_limit_up_refused": 6
+    },
+    "cross_segment_holdings": {
+     "n_noninitial_segment_boundaries": 2,
+     "n_boundaries_crossed_with_live_position": 0,
+     "live_crossings": [],
+     "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+     "PASS": true
+    },
+    "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_all_features_corrected_current_factor_lag0_1000.parquet"
+   },
+   "causal_factor": {
+    "pool": "1000",
+    "lag_trading_days": 0,
+    "variant": "causal_factor",
+    "n_months": 59,
+    "min_names": 20,
+    "max_names": 20,
+    "picks_sha256": "12551db6c56c156d9d7459e66fad044050483d74b5fb38ba2acf170aaf895b44",
+    "matched_causal_engine_12p5bp": {
+     "terminal": 3.7433,
+     "cagr": 0.3105,
+     "mdd_daily": -0.1689,
+     "calmar": 1.8381,
+     "sharpe_m": 1.435,
+     "n_trades": 2184,
+     "n_buy_unfilled": 5,
+     "n_limit_up_refused": 5
+    },
+    "cross_segment_holdings": {
+     "n_noninitial_segment_boundaries": 2,
+     "n_boundaries_crossed_with_live_position": 0,
+     "live_crossings": [],
+     "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+     "PASS": true
+    },
+    "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_causal_factor_features_1000.parquet"
+   },
+   "matched_feature_path_comparison": {
+    "comparison": "causal-factor features minus corrected-current-factor features; both use causal execution ledger",
+    "monthly_pick_overlap": [
+     {
+      "month": "2021-01-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-02-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-03-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2021-04-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-05-26",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2021-06-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-07-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2021-08-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-09-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-10-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-11-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2021-12-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-01-25",
+      "intersection": 18,
+      "symmetric_difference": 4
+     },
+     {
+      "month": "2022-02-22",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-03-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-04-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-05-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-06-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-07-27",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-08-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-09-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-10-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-11-24",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-12-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-01-20",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-02-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-03-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-04-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-05-25",
+      "intersection": 18,
+      "symmetric_difference": 4
+     },
+     {
+      "month": "2023-06-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-07-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-08-28",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-09-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-10-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-11-28",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-12-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-01-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-02-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-03-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-04-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-05-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-06-28",
+      "intersection": 18,
+      "symmetric_difference": 4
+     },
+     {
+      "month": "2024-07-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-08-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-09-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-10-29",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-11-26",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-12-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-01-22",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-02-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-03-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-04-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-05-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-06-26",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-07-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-08-28",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-09-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-10-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-11-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     }
+    ],
+    "terminal_difference": 0.029600000000000293,
+    "mdd_difference": -0.018799999999999983,
+    "calmar_difference": -0.21650000000000014
+   }
+  },
+  "905": {
+   "corrected_current_factor": {
+    "pool": "905",
+    "lag_trading_days": 0,
+    "variant": "corrected_current_factor",
+    "n_months": 59,
+    "min_names": 20,
+    "max_names": 20,
+    "picks_sha256": "5662a8665e22fc4eab0014a6b1ff4b4511902f09bec06ee598c56e74f63eb03e",
+    "native_current_vendor_engine_12p5bp": {
+     "terminal": 1.7051,
+     "cagr": 0.1155,
+     "mdd_daily": -0.2728,
+     "calmar": 0.4234,
+     "sharpe_m": 0.621,
+     "n_trades": 2175,
+     "n_buy_unfilled": 2,
+     "n_limit_up_refused": 2
+    },
+    "matched_causal_engine_12p5bp": {
+     "terminal": 1.7069,
+     "cagr": 0.1158,
+     "mdd_daily": -0.2728,
+     "calmar": 0.4243,
+     "sharpe_m": 0.621,
+     "n_trades": 2175,
+     "n_buy_unfilled": 2,
+     "n_limit_up_refused": 2
+    },
+    "cross_segment_holdings": {
+     "n_noninitial_segment_boundaries": 2,
+     "n_boundaries_crossed_with_live_position": 0,
+     "live_crossings": [],
+     "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+     "PASS": true
+    },
+    "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_all_features_corrected_current_factor_lag0_905.parquet"
+   },
+   "causal_factor": {
+    "pool": "905",
+    "lag_trading_days": 0,
+    "variant": "causal_factor",
+    "n_months": 59,
+    "min_names": 20,
+    "max_names": 20,
+    "picks_sha256": "8e5276253ae51382181c2d6baa57625ec515f8eeb2510059881151f1e535236f",
+    "matched_causal_engine_12p5bp": {
+     "terminal": 1.7679,
+     "cagr": 0.1238,
+     "mdd_daily": -0.2624,
+     "calmar": 0.472,
+     "sharpe_m": 0.672,
+     "n_trades": 2185,
+     "n_buy_unfilled": 2,
+     "n_limit_up_refused": 2
+    },
+    "cross_segment_holdings": {
+     "n_noninitial_segment_boundaries": 2,
+     "n_boundaries_crossed_with_live_position": 0,
+     "live_crossings": [],
+     "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+     "PASS": true
+    },
+    "picks_file": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/picks_causal_factor_features_905.parquet"
+   },
+   "matched_feature_path_comparison": {
+    "comparison": "causal-factor features minus corrected-current-factor features; both use causal execution ledger",
+    "monthly_pick_overlap": [
+     {
+      "month": "2021-01-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-02-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-03-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2021-04-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-05-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-06-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-07-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-08-26",
+      "intersection": 18,
+      "symmetric_difference": 4
+     },
+     {
+      "month": "2021-09-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-10-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-11-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2021-12-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-01-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-02-22",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-03-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-04-28",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-05-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-06-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-07-27",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-08-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-09-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-10-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2022-11-24",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2022-12-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-01-20",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-02-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-03-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-04-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-05-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-06-26",
+      "intersection": 14,
+      "symmetric_difference": 12
+     },
+     {
+      "month": "2023-07-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-08-28",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-09-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2023-10-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-11-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2023-12-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-01-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-02-29",
+      "intersection": 14,
+      "symmetric_difference": 12
+     },
+     {
+      "month": "2024-03-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-04-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-05-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-06-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-07-26",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2024-08-30",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-09-24",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-10-29",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-11-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2024-12-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-01-22",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-02-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-03-27",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-04-25",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-05-28",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-06-26",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-07-31",
+      "intersection": 19,
+      "symmetric_difference": 2
+     },
+     {
+      "month": "2025-08-28",
+      "intersection": 15,
+      "symmetric_difference": 10
+     },
+     {
+      "month": "2025-09-25",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-10-31",
+      "intersection": 20,
+      "symmetric_difference": 0
+     },
+     {
+      "month": "2025-11-28",
+      "intersection": 14,
+      "symmetric_difference": 12
+     }
+    ],
+    "terminal_difference": 0.06099999999999994,
+    "mdd_difference": 0.010399999999999965,
+    "calmar_difference": 0.047699999999999965
+   }
+  }
+ }
+}

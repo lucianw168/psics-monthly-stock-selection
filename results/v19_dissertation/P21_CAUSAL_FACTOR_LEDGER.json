@@ -1,0 +1,120 @@
+{
+ "factor_panel": {
+  "formula": "F_t=F_{t-1}*raw_close_{t-1}/preclose_off_t continuously within code; reset F=1 only at the first observation of a code; vendor-reported pre-close is complete after pair-level supplement",
+  "information_set": "Only same-day vendor-reported pre-close and prior raw close enter the recursion; the fields are retrieved in the current query and do not constitute a historical vendor-vintage archive.",
+  "factor_path_comparison_normalisation": "within each (code, segment_id), never code-only",
+  "rows": 4238140,
+  "vendor_preclose_original_local_coverage": 0.9897778270656468,
+  "preclose_supplement_rows_used": 43323,
+  "original_missing_preclose_vendor_jump_gt_1bp_rows": 184,
+  "original_missing_preclose_vendor_jump_gt_1pct_rows": 78,
+  "all_vendor_jump_action_gaps_filled": true,
+  "preclose_supplement_provenance": {
+   "fetched_utc": "2026-08-29T06:42:58Z",
+   "api": "Baostock query_history_k_data_plus(adjustflag=3).preclose; Tushare Pro daily.pre_close only as fallback",
+   "scope": "Only codes missing local canonical preclose_off; 2019-01-01 to 2025-12-31; one-time frozen cache; no pct_chg or adjusted-close inference",
+   "requested_codes": 39,
+   "requested_code_date_pairs": 43323,
+   "returned_codes": 39,
+   "all_original_missing_pairs_filled": true,
+   "baostock_primary": true,
+   "tushare_fallback_codes": [],
+   "rows": 43578,
+   "failures": [],
+   "sha256": "cb9d37970df7acd1c809281f5110c80450fa313ef962989b68d0dea8124ff00c"
+  },
+  "causal_factor_coverage": 1.0,
+  "vendor_preclose_reference_coverage": 1.0,
+  "n_transition_ratio_dev_gt_1bp": 50162,
+  "n_transition_ratio_dev_gt_10bp": 30530,
+  "n_transition_ratio_dev_gt_1pct": 8128,
+  "n_segments": 2715,
+  "factor_continuous_across_canonical_segment_boundaries": true,
+  "vendor_vs_causal_normalised_log_path_corr": 0.9993496029928197,
+  "causal_over_vendor_normalised_path_ratio_quantiles": {
+   "0.001": 0.9083937777722378,
+   "0.01": 0.965666234018394,
+   "0.5": 1.0,
+   "0.99": 1.016834114547391,
+   "0.999": 1.0648330058939097
+  },
+  "corporate_action_continuity_max_abs_error": 4.547473508864641e-13,
+  "source_execution_sha256": "0b70b97d1dc303ec3c8dbdc79d8f99bc3e451d56898185210bf701cc0dd6460f",
+  "output_sha256": "0c35acaa507a675d1f72f454241db6fc048a1599040b850e6c2493b15b669cda"
+ },
+ "pools": {
+  "1000": {
+   "frozen_picks_sha256": "ddd3ccba569e2ae58c6674c2bf5d9d072bb04983ac260da4bb6493dfded2b043",
+   "current_vendor_hfq": {
+    "terminal": 3.4426,
+    "cagr": 0.2882,
+    "mdd_daily": -0.167,
+    "calmar": 1.7259,
+    "sharpe_m": 1.359,
+    "n_trades": 2182,
+    "n_buy_unfilled": 7,
+    "n_limit_up_refused": 7
+   },
+   "causal_preclose_factor": {
+    "terminal": 3.4401,
+    "cagr": 0.288,
+    "mdd_daily": -0.167,
+    "calmar": 1.7248,
+    "sharpe_m": 1.357,
+    "n_trades": 2182,
+    "n_buy_unfilled": 7,
+    "n_limit_up_refused": 7
+   },
+   "cross_segment_holdings": {
+    "n_noninitial_segment_boundaries": 2,
+    "n_boundaries_crossed_with_live_position": 0,
+    "live_crossings": [],
+    "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+    "PASS": true
+   },
+   "delta": {
+    "terminal": -0.0025,
+    "cagr": -0.0002,
+    "mdd_daily": 0.0,
+    "calmar": -0.0011
+   }
+  },
+  "905": {
+   "frozen_picks_sha256": "efa7fff2d76120379e3092d47bb714010092b2729fc44ec8094cbb62d2071f0f",
+   "current_vendor_hfq": {
+    "terminal": 1.6964,
+    "cagr": 0.1144,
+    "mdd_daily": -0.2825,
+    "calmar": 0.4048,
+    "sharpe_m": 0.613,
+    "n_trades": 2173,
+    "n_buy_unfilled": 2,
+    "n_limit_up_refused": 2
+   },
+   "causal_preclose_factor": {
+    "terminal": 1.6982,
+    "cagr": 0.1146,
+    "mdd_daily": -0.2825,
+    "calmar": 0.4056,
+    "sharpe_m": 0.613,
+    "n_trades": 2173,
+    "n_buy_unfilled": 2,
+    "n_limit_up_refused": 2
+   },
+   "cross_segment_holdings": {
+    "n_noninitial_segment_boundaries": 2,
+    "n_boundaries_crossed_with_live_position": 0,
+    "live_crossings": [],
+    "accounting_treatment": "causal factor is continuous within code across canonical segment boundaries; a live holding therefore has no arbitrary factor-origin reset",
+    "PASS": true
+   },
+   "delta": {
+    "terminal": 0.0018,
+    "cagr": 0.0002,
+    "mdd_daily": 0.0,
+    "calmar": 0.0008
+   }
+  }
+ },
+ "interpretation": "Same frozen 59x20 picks and identical audited execution semantics; only the accounting adjustment factor changes from the 2026-retrieved vendor hfq snapshot to a forward recursion based on contemporaneous pre-close fields returned by the current vendor query. This is not a historical-vintage archive."
+}

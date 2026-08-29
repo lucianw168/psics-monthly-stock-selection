@@ -1,0 +1,132 @@
+{
+ "scope": "industry-classification-only sensitivity; current-vintage vendor effective-date history observed with one-trading-day availability lag",
+ "strict_announcement_PIT": false,
+ "assignment_audit": {
+  "classification_source": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/audit_sw2021_index_member_raw.parquet",
+  "source_semantics": "current-vintage vendor history with effective in/out dates; no announcement/version archive",
+  "signal_availability_rule": "classification effective on the preceding trading day; no same-day use; no forward/back fill; unmatched rows=UNKNOWN",
+  "interval_rule": "in_date <= prior_trading_day(T) <= out_date (inclusive; null out=open); any active finite-out historical interval overrides an overlapping open/current row; within the same type latest in_date wins; after finite expiry the open row takes over",
+  "rows": 2548500,
+  "unknown_old_rows": 319101,
+  "unknown_effective_history_rows": 54732,
+  "known_both_rows": 2178588,
+  "known_both_classification_changed_rows": 69796,
+  "known_both_changed_fraction": 0.03203726450343066,
+  "first_signal_date_has_no_prior_classification": "2019-01-02",
+  "announcement_time_PIT_claim": false,
+  "finite_open_exact_in_date_conflict_codes": 69,
+  "manual_interval_resolution_assertions": [
+   {
+    "code": "[REDACTED_CODE]",
+    "tie_in_date": "2013-05-02",
+    "finite_test_date": "2017-06-30",
+    "expected_finite_l1": "801140.SI",
+    "resolved_finite_l1": "801140.SI",
+    "post_all_finite_date": "2021-12-11",
+    "resolved_post_finite_l1": "801970.SI",
+    "PASS": true
+   },
+   {
+    "code": "[REDACTED_CODE]",
+    "tie_in_date": "2021-05-25",
+    "finite_test_date": "2021-12-10",
+    "expected_finite_l1": "801140.SI",
+    "resolved_finite_l1": "801140.SI",
+    "post_all_finite_date": "2021-12-11",
+    "resolved_post_finite_l1": "801980.SI",
+    "PASS": true
+   },
+   {
+    "code": "[REDACTED_CODE]",
+    "tie_in_date": "2011-04-29",
+    "finite_test_date": "2021-12-10",
+    "expected_finite_l1": "801160.SI",
+    "resolved_finite_l1": "801160.SI",
+    "post_all_finite_date": "2021-12-11",
+    "resolved_post_finite_l1": "801970.SI",
+    "PASS": true
+   },
+   {
+    "code": "[REDACTED_CODE]",
+    "tie_in_date": "2017-04-11",
+    "finite_test_date": "2021-12-10",
+    "expected_finite_l1": "801160.SI",
+    "resolved_finite_l1": "801160.SI",
+    "post_all_finite_date": "2021-12-11",
+    "resolved_post_finite_l1": "801970.SI",
+    "PASS": true
+   },
+   {
+    "code": "[REDACTED_CODE]",
+    "tie_in_date": "2018-06-19",
+    "finite_test_date": "2021-12-10",
+    "expected_finite_l1": "801160.SI",
+    "resolved_finite_l1": "801160.SI",
+    "post_all_finite_date": "2021-12-11",
+    "resolved_post_finite_l1": "801970.SI",
+    "PASS": true
+   }
+  ],
+  "warning": "This is a conservative effective-date sensitivity, not proof of announcement-time PIT availability.",
+  "pool_coverage": {
+   "905": {
+    "member_rows": 849500,
+    "classified_rows": 836555,
+    "classified_fraction": 0.9847616244849912,
+    "changed_known_rows": 19981
+   },
+   "1000": {
+    "member_rows": 1699000,
+    "classified_rows": 1657213,
+    "classified_fraction": 0.9754049440847558,
+    "changed_known_rows": 49815
+   }
+  }
+ },
+ "table_audit": {
+  "pool_industry_rows": 104813,
+  "industry_event_rows": 105361,
+  "event_stock_source": "${PSICS_ROOT}/data/v19_dissertation/p21_pit/causal_feature_inputs/ignition_stock_day.parquet",
+  "unknown_preserved": true
+ },
+ "pools": {
+  "1000": {
+   "pool": "1000",
+   "lag_trading_days": 0,
+   "variant": "sw2021_effective_prior_day",
+   "n_months": 59,
+   "min_names": 20,
+   "max_names": 20,
+   "picks_sha256": "e7498f47ae551bddc9624b9dedcc7e1e131af81b834cc73f03edf839b709e83b",
+   "engine_12p5bp": {
+    "terminal": 3.2468,
+    "cagr": 0.2729,
+    "mdd_daily": -0.1739,
+    "calmar": 1.569,
+    "sharpe_m": 1.294,
+    "n_trades": 2198,
+    "n_buy_unfilled": 7,
+    "n_limit_up_refused": 7
+   }
+  },
+  "905": {
+   "pool": "905",
+   "lag_trading_days": 0,
+   "variant": "sw2021_effective_prior_day",
+   "n_months": 59,
+   "min_names": 20,
+   "max_names": 20,
+   "picks_sha256": "d5333a9f762aaeacb02af1e09ec3b08cf28091f8c9126967459f6d9da76c65bf",
+   "engine_12p5bp": {
+    "terminal": 1.9067,
+    "cagr": 0.1414,
+    "mdd_daily": -0.2231,
+    "calmar": 0.6335,
+    "sharpe_m": 0.734,
+    "n_trades": 2167,
+    "n_buy_unfilled": 2,
+    "n_limit_up_refused": 2
+   }
+  }
+ }
+}

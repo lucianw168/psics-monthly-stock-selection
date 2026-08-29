@@ -1,0 +1,170 @@
+[
+ {
+  "lvl": 1,
+  "t": "1. Introduction"
+ },
+ {
+  "lvl": 1,
+  "t": "2. Literature Review"
+ },
+ {
+  "lvl": 2,
+  "t": "2.1 Machine learning in the cross-section of returns"
+ },
+ {
+  "lvl": 2,
+  "t": "2.2 Trees versus neural networks on tabular data"
+ },
+ {
+  "lvl": 2,
+  "t": "2.3 Joint-embedding predictive architectures"
+ },
+ {
+  "lvl": 2,
+  "t": "2.4 Value-aware world models and decision-focused learning"
+ },
+ {
+  "lvl": 2,
+  "t": "2.5 World models in finance"
+ },
+ {
+  "lvl": 2,
+  "t": "2.6 Inference for trading systems"
+ },
+ {
+  "lvl": 1,
+  "t": "3. Data"
+ },
+ {
+  "lvl": 2,
+  "t": "3.1 Universes, sample and sources"
+ },
+ {
+  "lvl": 2,
+  "t": "3.2 Feature construction"
+ },
+ {
+  "lvl": 2,
+  "t": "3.3 Membership, industry coverage and price accounting"
+ },
+ {
+  "lvl": 2,
+  "t": "3.4 Labels and leakage discipline"
+ },
+ {
+  "lvl": 1,
+  "t": "4. Methodology and Analysis"
+ },
+ {
+  "lvl": 2,
+  "t": "4.1 The Predictive State-Innovation Core–Satellite Strategy"
+ },
+ {
+  "lvl": 2,
+  "t": "4.2 Exploratory hierarchical joint-embedding predictive model"
+ },
+ {
+  "lvl": 2,
+  "t": "4.3 Fusion read-out and the task-aware variant"
+ },
+ {
+  "lvl": 2,
+  "t": "4.4 Information-breakpoint probes"
+ },
+ {
+  "lvl": 2,
+  "t": "4.5 The two-by-two attribution experiment"
+ },
+ {
+  "lvl": 2,
+  "t": "4.6 Evaluation protocol and permutation gates"
+ },
+ {
+  "lvl": 1,
+  "t": "5. Results"
+ },
+ {
+  "lvl": 2,
+  "t": "5.1 Complete PSICS interface versus CSI 1000 buy-and-hold"
+ },
+ {
+  "lvl": 2,
+  "t": "5.2 Complete PSICS interface versus CSI 500 buy-and-hold"
+ },
+ {
+  "lvl": 2,
+  "t": "5.3 Financial performance and execution"
+ },
+ {
+  "lvl": 2,
+  "t": "5.4 What is attributable to the prediction component?"
+ },
+ {
+  "lvl": 2,
+  "t": "5.5 Exploratory joint-embedding augmentation"
+ },
+ {
+  "lvl": 1,
+  "t": "6. Discussion"
+ },
+ {
+  "lvl": 1,
+  "t": "7. Conclusions and Recommendations"
+ },
+ {
+  "lvl": 1,
+  "t": "References"
+ },
+ {
+  "lvl": 1,
+  "t": "Appendix A. Reproducibility record"
+ },
+ {
+  "lvl": 2,
+  "t": "A.1 Execution engine rules"
+ },
+ {
+  "lvl": 2,
+  "t": "A.2 Model hyper-parameters (selected specification)"
+ },
+ {
+  "lvl": 2,
+  "t": "A.3 Experiment-arm registry"
+ },
+ {
+  "lvl": 2,
+  "t": "A.4 Environment"
+ },
+ {
+  "lvl": 1,
+  "t": "Appendix B. Supporting experiments"
+ },
+ {
+  "lvl": 2,
+  "t": "B.1 Learner substitution"
+ },
+ {
+  "lvl": 2,
+  "t": "B.2 Descriptive two-by-two representation grid"
+ },
+ {
+  "lvl": 2,
+  "t": "B.3 Complete selected non-inferiority gates"
+ },
+ {
+  "lvl": 2,
+  "t": "B.4 Block-length and sector-coverage sensitivity"
+ },
+ {
+  "lvl": 2,
+  "t": "B.5 Unclassified-sector diagnostics"
+ },
+ {
+  "lvl": 2,
+  "t": "B.6 Hindsight representation diagnostic"
+ },
+ {
+  "lvl": 2,
+  "t": "B.7 Reporting conventions"
+ }
+]

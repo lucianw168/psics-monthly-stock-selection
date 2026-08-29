@@ -1,0 +1,22 @@
+{
+ "1000": {
+  "n_null": 199,
+  "real_terminal": 3.4426,
+  "real_calmar": 1.7259,
+  "null_median_terminal": 2.8547,
+  "null_q95_terminal": 2.9491,
+  "p_terminal": 0.005,
+  "p_calmar": 0.005,
+  "identity": "REAL twin picks bit-identical (set+order) to product; engine terminal exact (asserted in s11)"
+ },
+ "905": {
+  "n_null": 199,
+  "real_terminal": 1.6964,
+  "real_calmar": 0.4048,
+  "null_median_terminal": 1.8937,
+  "null_q95_terminal": 1.9559,
+  "p_terminal": 1.0,
+  "p_calmar": 1.0,
+  "identity": "REAL twin picks bit-identical (set+order) to product; engine terminal exact (asserted in s11)"
+ }
+}

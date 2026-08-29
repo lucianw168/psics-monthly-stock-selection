@@ -1,0 +1,32 @@
+{
+ "pool": "905",
+ "bar_innovation_ic": 0.05,
+ "n_months": 55,
+ "arms": {
+  "M1_innov_F5": {
+   "mean_innov_ic": 0.2339,
+   "ci95": [
+    0.1903,
+    0.2671
+   ],
+   "share_pos": 0.927
+  },
+  "M2_ostate_F5": {
+   "mean_innov_ic": 0.2379,
+   "ci95": [
+    0.196,
+    0.2697
+   ],
+   "share_pos": 0.909
+  },
+  "M3_innov_F4": {
+   "mean_innov_ic": 0.216,
+   "ci95": [
+    0.17,
+    0.2518
+   ],
+   "share_pos": 0.873
+  }
+ },
+ "data_increment_M1_minus_M3": 0.0179
+}
